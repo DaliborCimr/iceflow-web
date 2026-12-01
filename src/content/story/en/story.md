@@ -179,7 +179,9 @@ milestones:
       Mentality, discipline and form, match importance from the table, contract negotiation with
       ambition and loyalty, chemistry between pairs on the ice, optional club expenses, a bonus for
       the manager watching live, 71 goal animations in 194 clips, Google sign-in, push notifications,
-      Slovak as the eleventh language and an independent audit of the server.
+      Slovak as the eleventh language, regional times of day with a shared market and Elite, rookie
+      leagues for new clubs, game settings with sound and an automatic goalie pull, and an
+      independent audit of the server.
   - date: December 2026
     phase: launch
     phaseLabel: Plan

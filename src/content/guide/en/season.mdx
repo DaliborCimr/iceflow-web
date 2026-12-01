@@ -15,9 +15,10 @@ nobody waits long for the next chance.
   <Rule icon="calendar_month" title="21 game days">
     One game day is one real day. The season starts on day 1 and the final is played on day 21.
   </Rule>
-  <Rule icon="schedule" title="Three parts of the day">
-    Morning, afternoon and evening. That makes 63 blocks a season - games, training sessions,
-    sponsor payments and the market all run on them.
+  <Rule icon="schedule" title="Three blocks a day">
+    B1, B2 and B3, at times that depend on your club's region. That makes 63 blocks a season -
+    games, training sessions, sponsor payments and the market all run on them. Leagues are played
+    within a region; the transfer market and the Elite are shared by all regions.
   </Rule>
   <Rule icon="shield" title="Your league">
     Twelve teams. Everyone meets everyone four times, twice at home - 44 games in the group stage.
@@ -67,6 +68,19 @@ takes you through them.
   </Rule>
 </Rules>
 
+## Your first seasons
+
+A club placed into a league on day 15 or later plays the rest of that season as its **season
+zero**: the games are played, but the season is not one of the club's seasons - neither for the
+gradual unlocks nor for the Elite. Placed by day 19, only reaching the playoff semifinal can take it
+to the next Elite; placed from day 20, once the playoff has begun, the season leads to no Elite.
+Junior signing opens the next season either way.
+
+In its season zero and its first two seasons a club plays in a **rookie league**: six clubs
+starting out like yours and six bots of the same strength that stand still all season. The next
+season the rookies of that strength meet the same bots again. The league screen tells you which
+rookie season you are in and whether this season can take you to the Elite.
+
 ## Leagues drawn by strength
 
 Before every season clubs are drawn into new leagues, so that you play teams you can beat and that
@@ -77,13 +91,18 @@ can beat you. The draw looks at:
 - how its results compared with its strength,
 - how active its manager was.
 
+Every club plays in the strength tier it earned - the draw never moves it down among weaker clubs to
+make up a league; missing places are filled with bots of the same strength. The clubs of one league
+are spread over different leagues the next season, so you meet new opponents.
+
 For the placement part of the draw, clubs fall into four result categories: league playoff
 winner, Elite qualifier, other quarterfinalist, and group-stage exit. A regular-season top-two
 club eliminated in the quarterfinal belongs with Elite qualifiers, as does the Elite champion.
 The losing finalist and semifinalists share the qualifier category.
 
-Places that managers do not fill are taken by **bot clubs**. They play, train and trade by the same
-rules as everyone else.
+Places that managers do not fill are taken by **bot clubs**. Permanent bots play, train and trade by
+the same rules as everyone else; temporary bots that only fill up a league stand still - they
+neither train nor trade.
 
 ## Points and the table
 
@@ -97,7 +116,8 @@ rules as everyone else.
 Teams level on points are split by goal difference, then by their games against each other, then by
 goals scored. In your regular-league table, the gold line below second place marks direct
 qualification for next season’s Elite Series; the blue line below eighth marks the last playoff
-place. A bot above the gold line is eligible to fill a vacancy, not guaranteed a place.
+place. A bot above the gold line is eligible to fill a vacancy, not guaranteed a place. The gold
+line shows only when this season's placing can earn your club the Elite.
 
 ## Playoff
 
@@ -130,7 +150,7 @@ Elite is the league of the best clubs, played alongside your own league.
     group stage, reaching its league playoff semifinal, or winning the Elite Series title in the
     closing season. Any one route is enough; a club is entered only once. The defending Elite
     champion keeps that route even if it misses out through its regular league. A club can play
-    the Elite from its second season.
+    the Elite from its second season; a season zero does not count.
   </Rule>
   <Rule icon="groups" title="Groups of 24 and vacant places">
     The field is drawn in complete groups of 24. The number of guaranteed managed qualifiers is
@@ -142,6 +162,12 @@ Elite is the league of the best clubs, played alongside your own league.
     automatically. With no guaranteed managed qualifiers, the eligible pool fills the largest
     possible number of complete groups. If too few clubs exist, only complete groups are drawn;
     fewer than 24 eligible clubs means no Elite Series.
+  </Rule>
+  <Rule icon="tune" title="Groups by strength">
+    Managed qualifiers are grouped with clubs close to their own strength, and bots that fill a
+    group are the nearest to it. A club that was far below the best of its group meets a closer
+    group the next season. The Elite is shared by all regions and is drawn once every region has
+    moved into the new season.
   </Rule>
   <Rule icon="grid_view" title="Group stage: 6 Swiss-system rounds">
     Each round against a club with a similar record and never the same one twice - the

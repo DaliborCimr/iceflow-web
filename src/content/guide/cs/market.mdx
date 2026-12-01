@@ -30,9 +30,10 @@ Na přestupovém trhu se všechno platí **gold pucky** a aukce běží v reáln
 
 ### Jak aukce končí
 
-Nabídka nemá odpočet, dokud nikdo nepřihodí. **První příhoz spustí osmiminutovou aukci** a nejvyšší
-příhoz na konci hráče kupuje. Příhoz v posledních 90 sekundách aukci prodlouží tak, aby zbývalo 90
-sekund. <TestOnly />
+Přihazovat i kupovat můžeš hned, jak je hráč vystavený. Aukce skončí **nejdřív 24 hodin po
+vystavení** a nejméně **30 minut po prvním příhozu**; příhoz v posledních 5 minutách nastaví zbývající
+čas znovu na 5 minut. Nejvyšší příhoz na konci hráče kupuje. Rychlý nákup i rychlý prodej proběhnou
+hned. V testovací verzi jsou časy kratší - 1 hodina, 10 minut a 3 minuty.
 
 <Callout type="note">
   Přihazovat jde jen tam, kde má kádr na daném postu místo, a místo se počítá jako obsazené už od
@@ -64,7 +65,9 @@ sekund. <TestOnly />
   </Rule>
 </Rules>
 
-Trh je otevřený celou sezónu až do večera posledního dne a znovu se otevře s novou sezónou.
+Trh je otevřený celou sezónu až do bloku 2 posledního dne a znovu se otevře, jakmile začne nová
+sezóna. Nedokončené aukce se tehdy zruší a gold pucky držené za příhozy se vrátí. Trh je společný
+všem regionům.
 
 <Callout type="note" title="Odkud je odstupné">
   Podíl je převzatý z NHL: dvě třetiny zbývajícího platu, u hráče mladšího 26 let jedna třetina
@@ -113,9 +116,9 @@ Trh je otevřený celou sezónu až do večera posledního dne a znovu se otevř
   <Rule icon="autorenew" title="Automatické doplnění">
     Během sezóny nejde kádr prodejem dostat pod 5 hráčů v poli a 3 brankáře na postu. Pod tuto
     hranici se typicky dostane první den nové sezóny, kdy kádr automaticky opustí hráči, kteří
-    ukončili kariéru, a hráči, kterým vypršela smlouva. Klub pak chybějící místa doplní sám - ráno na
-    4 hráče v poli a 2 brankáře, aby šlo postavit sestavu, odpoledne na 5 a 3 - a zaplatí to
-    z dostupných gold pucků. Ráno tě upozorní, které posty se odpoledne doplní, takže je mezitím můžeš
+    ukončili kariéru, a hráči, kterým vypršela smlouva. Klub pak chybějící místa doplní sám - na začátku B1 na
+    4 hráče v poli a 2 brankáře, aby šlo postavit sestavu, na začátku B2 na 5 a 3 - a zaplatí to
+    z dostupných gold pucků. V B1 tě upozorní, které posty se v B2 doplní, takže je mezitím můžeš
     obsadit sám. Zranění hráči se do počtů započítávají.
   </Rule>
 </Rules>

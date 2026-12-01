@@ -15,9 +15,10 @@ Sezóna v Ice Flow trvá tri týždne skutočného času. Je krátka zámerne: k
   <Rule icon="calendar_month" title="21 herných dní">
     Jeden herný deň je jeden skutočný deň. Sezóna začína 1. dňom a finále sa hrá 21. deň.
   </Rule>
-  <Rule icon="schedule" title="Tri časti dňa">
-    Ráno, popoludnie a večer. Za sezónu je to 63 blokov - v nich bežia zápasy, tréningy, platby
-    sponzorov aj trh.
+  <Rule icon="schedule" title="Tri bloky denne">
+    B1, B2 a B3, v časoch podľa regiónu tvojho klubu. Za sezónu je to 63 blokov - v nich bežia zápasy,
+    tréningy, platby sponzorov aj trh. Ligy sa hrajú vnútri regiónu; prestupový trh a Elite sú
+    spoločné všetkým regiónom.
   </Rule>
   <Rule icon="shield" title="Tvoja liga">
     Dvanásť tímov. Každý hrá s každým štyrikrát, dvakrát doma - 44 zápasov základnej časti.
@@ -67,6 +68,19 @@ sezóny tvojho klubu, nie vek herného sveta. Keď sa otvoria predpoklady alebo 
   </Rule>
 </Rules>
 
+## Prvé sezóny
+
+Klub zaradený do ligy 15. deň alebo neskôr odohrá zvyšok sezóny ako svoju **nultú sezónu**:
+zápasy sa hrajú, ale sezóna nie je jednou zo sezón klubu - nepočíta sa pre postupné odomykanie ani
+pre Elite. Pri zaradení do 19. dňa ho do budúcej Elite môže dostať len postup do semifinále play-off;
+pri zaradení od 20. dňa, keď už play-off beží, nevedie sezóna do Elite vôbec. Podpisy juniorov sa
+v oboch prípadoch otvoria budúcu sezónu.
+
+V nultej a prvých dvoch sezónach hrá klub v **nováčikovskej lige**: šesť klubov, ktoré začínajú
+ako ten tvoj, a šesť botov rovnakej sily, ktoré celú sezónu stoja na mieste. Budúcu sezónu stretnú
+nováčikovia rovnakej sily tie isté boty znova. Obrazovka ligy ti povie, koľkú nováčikovskú sezónu
+hráš a či ťa táto sezóna môže dostať do Elite.
+
 ## Ligy podľa sily
 
 Pred každou sezónou sa kluby žrebujú do nových líg, aby hrali s tímami, ktoré môžu poraziť a ktoré
@@ -77,13 +91,18 @@ môžu poraziť ich. Žreb zohľadňuje:
 - ako výsledky zodpovedali sile tímu,
 - aktivitu manažéra.
 
+Každý klub hrá vo výkonnostnej úrovni, ktorú si vybojoval - žreb ho nikdy neposunie medzi slabšie
+kluby len preto, aby doplnil ligu; chýbajúce miesta zaplnia boty rovnakej sily. Kluby jednej ligy sa
+budúcu sezónu rozdelia do rôznych líg, takže stretneš nových súperov.
+
 Hodnotenie umiestnenia pre žreb rozlišuje štyri výsledkové skupiny: víťaza ligového play-off,
 kvalifikovaných do Elite, ostatných štvrťfinalistov a tímy vyradené v základnej časti. Klub z prvých
 dvoch miest základnej časti, ktorý vypadne vo štvrťfinále, patrí medzi kvalifikovaných do Elite,
 rovnako ako víťaz Elite série. Porazený finalista a semifinalisti majú rovnakú výsledkovú skupinu.
 
-Miesta, ktoré neobsadia manažéri, zaplnia **botie kluby**. Hrajú, trénujú a obchodujú podľa rovnakých
-pravidiel ako všetci ostatní.
+Miesta, ktoré neobsadia manažéri, zaplnia **botie kluby**. Stále boty hrajú, trénujú a obchodujú
+podľa rovnakých pravidiel ako všetci ostatní; dočasné boty, ktoré len dopĺňajú ligu, stoja na
+mieste - netrénujú ani neobchodujú.
 
 ## Body a tabuľka
 
@@ -97,7 +116,8 @@ pravidiel ako všetci ostatní.
 Pri rovnosti bodov rozhoduje rozdiel skóre, potom vzájomné zápasy, potom strelené góly. V tabuľke
 tvojej bežnej ligy označuje zlatá čiara za 2. miestom priamy postup do budúcej Elite série, modrá čiara za
 8. miestom posledné postupové miesto do play-off. Bot nad zlatou čiarou smie doplniť voľné miesta,
-automatický postup však nemá.
+automatický postup však nemá. Zlatá čiara sa ukazuje len vtedy, keď môže umiestnenie v tejto sezóne
+tvojmu klubu vybojovať Elite.
 
 ## Play-off
 
@@ -130,7 +150,7 @@ Elite je liga najlepších klubov, ktorá sa hrá súbežne s tvojou ligou.
     svojej bežnej ligy, postupom do semifinále ligového play-off alebo titulom v Elite sérii končiacej
     sezóny. Stačí splniť jednu podmienku; každý klub sa žrebuje len raz. Obhajca titulu Elite má
     túto cestu aj vtedy, keď sa nekvalifikuje zo svojej bežnej ligy. Hrať Elite môže klub až od
-    svojej 2. sezóny.
+    svojej 2. sezóny; nultá sezóna sa nepočíta.
   </Rule>
   <Rule icon="groups" title="Skupiny po 24 a voľné miesta">
     Hrá sa v úplných skupinách po 24. Počet zaistených manažérskych postupujúcich sa zaokrúhli
@@ -141,6 +161,12 @@ Elite je liga najlepších klubov, ktorá sa hrá súbežne s tvojou ligou.
     boti sa nezúčastňujú. Boti nepostupujú automaticky. Ak nie sú žiadni zaistení manažérski
     postupujúci, zo spôsobilých klubov vznikne najväčší možný počet celých skupín. Pri nedostatku
     klubov vzniknú len celé skupiny; pri menej než 24 spôsobilých kluboch Elite séria nevznikne.
+  </Rule>
+  <Rule icon="tune" title="Skupiny podľa sily">
+    Postupujúce manažérske kluby sa žrebujú do skupín s klubmi blízkej sily a boty, ktoré skupinu
+    dopĺňajú, sú jej najbližšie. Klub, ktorý bol hlboko pod najlepším vo svojej skupine, dostane
+    budúcu sezónu bližšiu skupinu. Elite je spoločná všetkým regiónom a žrebuje sa, až keď všetky
+    regióny prejdú do novej sezóny.
   </Rule>
   <Rule icon="grid_view" title="Skupina: 6 kôl švajčiarskym systémom">
     Zakaždým proti klubu s podobnou bilanciou a nikdy dvakrát proti rovnakému - tak funguje

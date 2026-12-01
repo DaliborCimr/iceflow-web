@@ -30,9 +30,10 @@ Everything on the transfer market is paid in **gold pucks**, and auctions run in
 
 ### How an auction ends
 
-A listing has no countdown until someone bids. The **first bid starts an eight-minute auction**, and
-the highest bid at closing buys the player. A bid in the last 90 seconds extends the auction so that
-90 seconds remain. <TestOnly />
+You can bid or buy as soon as a player is listed. An auction ends **no sooner than 24 hours after
+listing** and at least **30 minutes after the first bid**; a bid in the last 5 minutes resets the time
+left to 5 minutes. The highest bid at closing buys the player. Quick buy and quick sell are
+immediate. In the test version the times are shorter - 1 hour, 10 minutes and 3 minutes.
 
 <Callout type="note">
   You can only bid where your squad has room at the position, and the place counts as taken from the
@@ -65,7 +66,9 @@ the highest bid at closing buys the player. A bid in the last 90 seconds extends
   </Rule>
 </Rules>
 
-The market is open all season until the evening of the last day and reopens with the new season.
+The market is open all season until block 2 of the last day and reopens once the new season has
+begun. Auctions not finished by then are cancelled and the gold pucks held for bids come back. The
+market is shared by all regions.
 
 <Callout type="note" title="Where the buyout comes from">
   The share is the NHL's: two thirds of the remaining salary, one third for a player under 26
@@ -117,9 +120,9 @@ The market is open all season until the evening of the last day and reopens with
     During the season, selling can never take a position below 5 skaters or 3 goalies. A squad
     typically drops below that on the first day of a new season, when players who retired and players
     whose contracts ran out leave automatically. The club then fills the gaps itself - to 4 skaters
-    and 2 goalies in the morning, so a lineup can be played, and to 5 and 3 in the afternoon - paying
-    from available gold pucks. In the morning it tells you which positions the afternoon top-up will
-    fill, so you can sign your own players in between. Injured players still count.
+    and 2 goalies at the start of B1, so a lineup can be played, and to 5 and 3 at the start of B2 -
+    paying from available gold pucks. In B1 it tells you which positions the B2 top-up will fill,
+    so you can sign your own players in between. Injured players still count.
   </Rule>
 </Rules>
 
