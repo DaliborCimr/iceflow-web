@@ -177,8 +177,7 @@ milestones:
       Mentalita, disciplína a forma, důležitost zápasu podle tabulky, vyjednávání smluv s ambicí
       a loajalitou, sehranost dvojic na ledě, volitelné výdaje klubu, bonus za manažera u živého
       zápasu, 71 gólových animací ve 194 klipech, přihlášení přes Google, push notifikace,
-      slovenština jako jedenáctý jazyk, regionální časy dne se společným trhem a Elite, nováčkovské
-      ligy pro nové kluby, nastavení hry se zvukem a automatickým odvoláním brankáře a nezávislý
+      slovenština jako jedenáctý jazyk, regionální časy dne se společným trhem a Elite, nastavení hry se zvukem a automatickým odvoláním brankáře a nezávislý
       audit serveru.
   - date: Prosinec 2026
     phase: launch
