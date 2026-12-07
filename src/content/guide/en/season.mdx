@@ -175,8 +175,9 @@ Elite is the league of the best clubs, played alongside your own league.
     The field is drawn in complete groups of 24. The number of guaranteed managed qualifiers is
     rounded up to a full group when enough eligible clubs exist. Vacancies go first to other
     managed clubs: third to fifth in their group stage, then the rest, ordered by points, goal
-    difference and goals scored. Places still left are filled by bots. With no guaranteed managed qualifiers, the eligible pool fills the largest
-    possible number of complete groups. If too few clubs exist, only complete groups are drawn;
+    difference and goals scored. Bots fill any places left. If there are eligible managed clubs but none
+    earned a place, the Elite is not drawn. If the pool contains only bots, it fills as many complete
+    groups as possible. If too few clubs exist, only complete groups are drawn;
     fewer than 24 eligible clubs means no Elite Series.
   </Rule>
   <Rule icon="tune" title="Groups by strength">
@@ -256,7 +257,9 @@ rule applies to the first team's playoff and to the farm's, but the games count 
   <Rule icon="rule" title="Two exceptions">
     Each team may still dress two players who have not qualified, per game. In the first team they go
     to the goalies first; past the two, an ineligible player's place goes to the best eligible
-    reserve, or the line plays a man short. On the farm they go first to positions it would
+    reserve. If no eligible replacement is available, the first team may dress one extra ineligible
+    skater as an emergency exception. Any further vacancy leaves a shorter bench. On the farm the
+    two exceptions go first to positions it would
     otherwise have to borrow for, then to the best player left.
   </Rule>
 </Rules>
