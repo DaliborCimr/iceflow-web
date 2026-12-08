@@ -180,11 +180,14 @@ milestones:
       slovenština jako jedenáctý jazyk, regionální časy dne se společným trhem a Elite, nastavení hry se zvukem a automatickým odvoláním brankáře a nezávislý
       audit serveru.
   - date: Prosinec 2026
-    phase: launch
-    phaseLabel: Plán
-    title: Testování matematiky
+    phase: server
+    phaseLabel: Server
+    title: Rapid naživo, výkon a audity
     text: >-
-      Ověřování herní matematiky - ekonomiky, vývoje hráčů a zápasů - a dolaďování balancu.
+      Rapid liga hraná živě s vylosovaným kalendářem, animace střel od modré čáry, krátkých her bez
+      brankáře a zákroků holí, rychlejší trh a živé změny, zátěžové testy a od 6. prosince opakovaný
+      společný audit serveru a mobilu v 16 oblastech s opravami. Do konce měsíce ověřování herní
+      matematiky - ekonomiky, vývoje hráčů a zápasů - a dolaďování balancu.
   - date: Leden 2027
     phase: launch
     phaseLabel: Plán

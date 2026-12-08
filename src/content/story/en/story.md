@@ -182,11 +182,15 @@ milestones:
       Slovak as the eleventh language, regional times of day with a shared market and Elite, game settings with sound and an automatic goalie pull, and an
       independent audit of the server.
   - date: December 2026
-    phase: launch
-    phaseLabel: Plan
-    title: Testing the maths
+    phase: server
+    phaseLabel: Server
+    title: Live Rapid, performance and audits
     text: >-
-      Checking the game's maths - economy, player development and matches - and fine-tuning the balance.
+      The Rapid league played live on a drawn calendar, animations of point shots, short
+      empty-net plays and stick checks, a faster market and faster live changes, load tests and,
+      from 6 December, a repeated joint audit of the server and the app across 16 areas with fixes.
+      For the rest of the month: checking the game's maths - economy, player development and
+      matches - and fine-tuning the balance.
   - date: January 2027
     phase: launch
     phaseLabel: Plan
