@@ -44,7 +44,7 @@ areas:
       zápasu. Nejde o fyzikálny záznam, ale zachovávajú herný kontext.
     facts:
       - Všetky góly a ďalšie šance rovnomerne rozložené počas zápasu
-      - Viac než 100 rôznych gólových akcií v 320 klipoch v šiestich druhoch útoku - od brejku po obídenie bránky
+      - Viac než 100 rôznych gólových akcií v 314 klipoch v šiestich druhoch útoku - od brejku po obídenie bránky
       - Akcia sa vyberá podľa skutočného početného stavu, brankárov a počtu asistencií (5 na 5, 6 na 5 s prázdnou bránkou, presilovka 5 na 3 a ďalšie)
       - Šanca končí podľa skutočnej strely - zákrokom, dorážkou alebo strelou mimo bránku - a obrancovia sa v záberoch snažia akciu zastaviť, aj zákrokom hokejkou
       - Zábery vznikajú vo vlastnom editore animácií vytvorenom pre tento projekt

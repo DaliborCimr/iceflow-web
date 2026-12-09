@@ -1,0 +1,180 @@
+---
+// Two made-up prospects showing how scouting ranges mislead: the real rating never sits at a
+// range's very edge, but each rating's range is shifted to its own side
+// (JuniorScoutingRangeMath / JuniorScoutingService: separate split per rating, kept between
+// SPLIT_MIN and SPLIT_MAX). Prospect A's ranges sit higher, prospect B is the better player.
+// Illustration only - the numbers are invented, the rule is the server's.
+import { defaultLocale, type Locale } from '../../i18n/ui';
+
+const labels = {
+  en: {
+    title: 'Two prospects: what the ranges show and what they really are',
+    a: 'Prospect A - looks better',
+    b: 'Prospect B - looks worse',
+    ratings: ['ATT', 'DEF', 'PHY'],
+    range: 'range you see',
+    real: 'real rating (hidden in the game)',
+    sum: 'real total',
+  },
+  cs: {
+    title: 'Dva prospekti: co ukazují rozsahy a jací doopravdy jsou',
+    a: 'Prospekt A - vypadá lépe',
+    b: 'Prospekt B - vypadá hůř',
+    ratings: ['ÚT', 'OBR', 'FYZ'],
+    range: 'rozsah, který vidíš',
+    real: 'skutečná hodnota (ve hře skrytá)',
+    sum: 'skutečný součet',
+  },
+  sk: {
+    title: 'Dvaja prospekti: čo ukazujú rozsahy a akí naozaj sú',
+    a: 'Prospekt A - vyzerá lepšie',
+    b: 'Prospekt B - vyzerá horšie',
+    ratings: ['ÚT', 'OBR', 'FYZ'],
+    range: 'rozsah, ktorý vidíš',
+    real: 'skutočná hodnota (v hre skrytá)',
+    sum: 'skutočný súčet',
+  },
+};
+const l = labels[(Astro.params.lang as Locale) as keyof typeof labels] ?? labels[defaultLocale as 'en'];
+
+// [min, max, real] per rating.
+const prospects = [
+  { name: l.a, rows: [[44, 60, 47], [38, 54, 50], [46, 62, 49]] },
+  { name: l.b, rows: [[40, 56, 53], [36, 52, 48], [38, 54, 51]] },
+];
+const lo = 30;
+const hi = 65;
+const x0 = 90;
+const x1 = 600;
+const x = (v: number) => x0 + ((v - lo) * (x1 - x0)) / (hi - lo);
+const ticks = [30, 40, 50, 60];
+const rowH = 30;
+const panelH = 38 + rowH * 3;
+const height = 30 + panelH * prospects.length + 10;
+---
+
+<figure class="chart">
+  <svg viewBox={`0 0 640 ${height}`} role="img" aria-label={l.title}>
+    <title>{l.title}</title>
+    {ticks.map((t) => (
+      <>
+        <line class="grid" x1={x(t)} x2={x(t)} y1="22" y2={height - 10} />
+        <text class="axis mid" x={x(t)} y="14">{t}</text>
+      </>
+    ))}
+    {prospects.map((p, i) => {
+      const top = 30 + panelH * i;
+      const total = p.rows.reduce((s, r) => s + r[2], 0);
+      return (
+        <>
+          <text class="axis strong" x="10" y={top + 18}>{p.name}</text>
+          <text class="axis end" x="630" y={top + 18}>{l.sum}: {total}</text>
+          {p.rows.map((r, j) => {
+            const y = top + 38 + rowH * j;
+            return (
+              <>
+                <text class="axis" x="10" y={y + 5}>{l.ratings[j]}</text>
+                <rect class="range" x={x(r[0])} y={y - 8} width={x(r[1]) - x(r[0])} height="16" rx="8" />
+                <text class="axis small end" x={x(r[0]) - 6} y={y + 4}>{r[0]}</text>
+                <text class="axis small" x={x(r[1]) + 6} y={y + 4}>{r[1]}</text>
+                <circle class="real" cx={x(r[2])} cy={y} r="6" />
+                <text class="value mid" x={x(r[2])} y={y - 12}>{r[2]}</text>
+              </>
+            );
+          })}
+        </>
+      );
+    })}
+  </svg>
+  <figcaption>
+    <span><i class="k-range"></i>{l.range}</span>
+    <span><i class="k-real"></i>{l.real}</span>
+  </figcaption>
+</figure>
+
+<style>
+  .chart {
+    margin: 1.2em 0 1.6em;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 14px 10px;
+  }
+
+  svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .grid {
+    stroke: var(--border);
+  }
+
+  .range {
+    fill: color-mix(in srgb, var(--accent) 28%, transparent);
+    stroke: color-mix(in srgb, var(--accent) 55%, transparent);
+  }
+
+  .real {
+    fill: var(--text);
+    stroke: var(--surface);
+    stroke-width: 2;
+  }
+
+  .axis {
+    fill: var(--muted);
+    font-size: 13px;
+  }
+
+  .small {
+    font-size: 11px;
+  }
+
+  .value {
+    fill: var(--text);
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  .strong {
+    fill: var(--text);
+    font-weight: 700;
+  }
+
+  .end {
+    text-anchor: end;
+  }
+
+  .mid {
+    text-anchor: middle;
+  }
+
+  figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 6px;
+  }
+
+  figcaption i {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    margin-right: 6px;
+    vertical-align: -1px;
+  }
+
+  .k-range {
+    background: color-mix(in srgb, var(--accent) 28%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  }
+
+  .k-real {
+    background: var(--text);
+    border-radius: 50% !important;
+  }
+</style>

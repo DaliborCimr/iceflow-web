@@ -44,7 +44,7 @@ areas:
       events. They are not a physical replay, but they keep the game context.
     facts:
       - All goals plus additional chances, spread evenly through the match
-      - Over 100 different scoring plays in 320 clips, in six kinds of attack - from a break to a wrap-around
+      - Over 100 different scoring plays in 314 clips, in six kinds of attack - from a break to a wrap-around
       - The play is picked by the real manpower, goalies and number of assists (5v5, 6v5 empty net, 5v3 power play and others)
       - A chance ends as the real shot did - a save, a rebound or a miss - and defenders try to stop the play, stick checks included
       - Clips are authored in a dedicated animation editor built for the project

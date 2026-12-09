@@ -4,6 +4,7 @@ import GuideLayout from '../../../layouts/GuideLayout.astro';
 import Rule from '../../../components/guide/Rule.astro';
 import Rules from '../../../components/guide/Rules.astro';
 import Callout from '../../../components/guide/Callout.astro';
+import JuniorRangeChart from '../../../components/guide/JuniorRangeChart.astro';
 import ExperienceChart from '../../../components/guide/ExperienceChart.astro';
 import StrengthChart from '../../../components/guide/StrengthChart.astro';
 import SeasonTimeline from '../../../components/guide/SeasonTimeline.astro';
@@ -31,7 +32,7 @@ const t = useTranslations(lang);
 const { item } = Astro.props;
 const items = await getGuide(lang);
 const { Content, headings } = await render(item.entry);
-const components = { Rule, Rules, Callout, ExperienceChart, StrengthChart, SeasonTimeline, TacticFitTable, Sources, Screenshot, Clip, ShotPair, TestOnly, GoalDiffChart };
+const components = { Rule, Rules, Callout, ExperienceChart, JuniorRangeChart, StrengthChart, SeasonTimeline, TacticFitTable, Sources, Screenshot, Clip, ShotPair, TestOnly, GoalDiffChart };
 ---
 
 <GuideLayout

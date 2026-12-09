@@ -36,9 +36,12 @@ checked. How the probabilities are tuned against real hockey is on the
 
 ## When one team is stronger
 
-In a match, a team's strength comes from its players' attributes. The chart shows how often a team wins when **every attribute of every player, goalies included, is higher
-by the given number of points** than the opponent's, with everything else equal. Measured on 40,000
-matches per gap.
+In a match, a team's strength comes mostly from its players' attributes, but also from form,
+energy, tactics and how they suit the players, chemistry, mentality and home ice. The chart
+isolates the attributes: it shows how often a team wins when **every attribute of every player,
+goalies included, is higher by the given number of points** than the opponent's, with default
+tactics and everything else equal. It is one exact measurement on 40,000 matches per gap, not a mix
+of different set-ups - in a real game the other factors move the odds around these values.
 
 <StrengthChart />
 
@@ -258,7 +261,7 @@ sources are listed under the tables, and which player types suit each tactic is 
 
 <Clip src="goal-highlight.mp4" poster="highlight" label="Goal animation on the rink" caption="A goal highlight. The animation matches the manpower and the number of assists of the real goal." />
 
-The library holds **71 different scoring plays** in 194 clips - variants for the number of assists
+The game plays **101 different scoring plays** in 314 clips - variants for the number of assists
 and mirrored sides do not count as new plays. They fall into six kinds of attack: break, transition,
 cycle, pressure, dump and chase, and wrap-around.
 
@@ -266,17 +269,17 @@ cycle, pressure, dump and chase, and wrap-around.
 
 | Skaters (scoring team first) | Break | Transition | Cycle | Pressure | Dump and chase | Wrap-around | Plays |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 5 on 5 | 2 | 3 | 2 | 3 | 3 | 2 | 15 |
-| 5 on 4 | 0 | 1 | 4 | 1 | 1 | 0 | 7 |
-| 5 on 3 | 0 | 1 | 2 | 0 | 1 | 0 | 4 |
-| 4 on 5 | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| 4 on 4 | 1 | 2 | 1 | 0 | 0 | 0 | 4 |
-| 4 on 3 | 0 | 1 | 2 | 0 | 1 | 0 | 4 |
-| 3 on 5 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| 3 on 4 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| 3 on 3 | 1 | 2 | 1 | 0 | 0 | 0 | 4 |
-| Own goalie pulled (6 on 3 to 4 on 5) | 0 | 3 | 9 | 0 | 3 | 0 | 15 |
-| Opponent's net empty (5 on 6 to 3 on 4) | 9 | 0 | 0 | 0 | 0 | 0 | 9 |
+| 5 on 5 | 5 | 2 | 4 | 2 | 3 | 2 | 18 |
+| 5 on 4 | 3 | 1 | 5 | 1 | 1 | 0 | 11 |
+| 5 on 3 | 0 | 1 | 4 | 1 | 1 | 0 | 7 |
+| 4 on 5 | 7 | 0 | 1 | 0 | 0 | 0 | 8 |
+| 4 on 4 | 4 | 2 | 3 | 1 | 0 | 0 | 10 |
+| 4 on 3 | 0 | 1 | 4 | 1 | 1 | 0 | 7 |
+| 3 on 5 | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
+| 3 on 4 | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
+| 3 on 3 | 1 | 2 | 2 | 1 | 0 | 0 | 6 |
+| Own goalie pulled (6 on 5 to 6 on 3) | 0 | 3 | 6 | 3 | 3 | 0 | 15 |
+| Opponent's net empty (5 on 6 to 3 on 6) | 9 | 0 | 0 | 0 | 0 | 0 | 9 |
 
 </div>
 

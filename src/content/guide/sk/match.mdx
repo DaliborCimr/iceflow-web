@@ -36,8 +36,12 @@ Ako sú pravdepodobnosti naladené voči skutočnému hokeju, ukazuje stránka
 
 ## Keď je jeden tím silnejší
 
-V zápase vychádza sila tímu z atribútov jeho hráčov. Graf ukazuje, ako často tím vyhrá, keď má **každý atribút každého hráča vrátane brankárov vyšší o daný
-počet bodov** než súper a všetko ostatné je rovnaké. Zmerané na 40 000 zápasoch pre každý rozdiel.
+V zápase vychádza sila tímu hlavne z atribútov jeho hráčov, ale aj z formy, energie, taktiky a toho,
+ako hráčom sedí, zo zohratosti, mentality a domáceho prostredia. Graf izoluje atribúty: ukazuje, ako
+často tím vyhrá, keď má **každý atribút každého hráča vrátane brankárov vyšší o daný počet bodov**
+než súper, s predvolenou taktikou a všetkým ostatným rovnakým. Je to jedno presné meranie na 40 000
+zápasoch pre každý rozdiel, nie priemer rôznych nastavení - v skutočnom zápase ostatné vplyvy šance
+okolo týchto hodnôt posúvajú.
 
 <StrengthChart />
 
@@ -246,7 +250,7 @@ tabuľkami a ktoré typy hráčov sa ku ktorej taktike hodia, ukazuje stránka [
 
 <Clip src="goal-highlight.mp4" poster="highlight" label="Animácia gólu na klzisku" caption="Záber gólu. Animácia zodpovedá početnému stavu a počtu asistencií skutočného gólu." />
 
-Knižnica má **71 rôznych gólových akcií** v 194 klipoch - varianty podľa počtu asistencií a zrkadlené
+Hra prehráva **101 rôznych gólových akcií** v 314 klipoch - varianty podľa počtu asistencií a zrkadlené
 strany sa ako nové akcie nepočítajú. Delia sa na šesť druhov útoku: brejk, prechod, kombinácia
 v pásme, tlak, nahodenie a dobehnutie a obídenie bránky.
 
@@ -254,17 +258,17 @@ v pásme, tlak, nahodenie a dobehnutie a obídenie bránky.
 
 | Korčuliari (skórujúci tím prvý) | Brejk | Prechod | Kombinácia | Tlak | Nahodenie | Obídenie | Akcie |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 5 na 5 | 2 | 3 | 2 | 3 | 3 | 2 | 15 |
-| 5 na 4 | 0 | 1 | 4 | 1 | 1 | 0 | 7 |
-| 5 na 3 | 0 | 1 | 2 | 0 | 1 | 0 | 4 |
-| 4 na 5 | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| 4 na 4 | 1 | 2 | 1 | 0 | 0 | 0 | 4 |
-| 4 na 3 | 0 | 1 | 2 | 0 | 1 | 0 | 4 |
-| 3 na 5 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| 3 na 4 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| 3 na 3 | 1 | 2 | 1 | 0 | 0 | 0 | 4 |
-| Vlastný brankár odvolaný (6 na 3 až 4 na 5) | 0 | 3 | 9 | 0 | 3 | 0 | 15 |
-| Súperova bránka prázdna (5 na 6 až 3 na 4) | 9 | 0 | 0 | 0 | 0 | 0 | 9 |
+| 5 na 5 | 5 | 2 | 4 | 2 | 3 | 2 | 18 |
+| 5 na 4 | 3 | 1 | 5 | 1 | 1 | 0 | 11 |
+| 5 na 3 | 0 | 1 | 4 | 1 | 1 | 0 | 7 |
+| 4 na 5 | 7 | 0 | 1 | 0 | 0 | 0 | 8 |
+| 4 na 4 | 4 | 2 | 3 | 1 | 0 | 0 | 10 |
+| 4 na 3 | 0 | 1 | 4 | 1 | 1 | 0 | 7 |
+| 3 na 5 | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
+| 3 na 4 | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
+| 3 na 3 | 1 | 2 | 2 | 1 | 0 | 0 | 6 |
+| Vlastný brankár odvolaný (6 na 5 až 6 na 3) | 0 | 3 | 6 | 3 | 3 | 0 | 15 |
+| Súperova bránka prázdna (5 na 6 až 3 na 6) | 9 | 0 | 0 | 0 | 0 | 0 | 9 |
 
 </div>
 
