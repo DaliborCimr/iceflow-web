@@ -1,6 +1,6 @@
 ---
 title: Príbeh Ice Flow
-description: Ako jeden vývojár v spolupráci s AI navrhol a postavil online hokejového manažéra pre mobil medzi aprílom a novembrom 2026.
+description: Ako jeden vývojár v spolupráci s AI navrhol a postavil online hokejového manažéra pre mobil medzi aprílom a decembrom 2026.
 lead: >-
   Ice Flow: Hockey Manager je online manažérska hra o ľadovom hokeji pre mobilné telefóny, ktorú vyvíja jeden
   človek. Okrem časti grafiky, ktorá bola dokončená vo Photoshope, vzniklo zhruba 99 % práce -
@@ -10,20 +10,20 @@ lead: >-
 stats:
   - value: '1'
     label: vývojár
-  - value: '7'
-    label: mesiacov vývoja, apríl - november 2026
+  - value: '8'
+    label: mesiacov vývoja, apríl - december 2026
   - value: '4'
     label: kódové bázy - prototyp enginu, server, mobilná aplikácia, editor animácií
-  - value: '2 000+'
+  - value: '2 600+'
     label: commitov
-  - value: '~290 000'
+  - value: '~370 000'
     label: riadkov kódu
   - value: '11'
     label: jazykov v aplikácii aj na webe
 storyTitle: Ako hra vznikala
 areasTitle: Čo hra obsahuje
 areasIntro: >-
-  Prehľad hlavných systémov k stavu v novembri 2026. Čísla zodpovedajú súčasnému nastaveniu hry a
+  Prehľad hlavných systémov k stavu v decembri 2026. Čísla zodpovedajú súčasnému nastaveniu hry a
   pri balancovaní sa môžu meniť.
 areas:
   - title: Živé koučovanie
@@ -44,9 +44,9 @@ areas:
       zápasu. Nejde o fyzikálny záznam, ale zachovávajú herný kontext.
     facts:
       - Všetky góly a ďalšie šance rovnomerne rozložené počas zápasu
-      - 71 rôznych gólových akcií v 194 klipoch v šiestich druhoch útoku - od brejku po obídenie bránky
+      - Viac než 100 rôznych gólových akcií v 320 klipoch v šiestich druhoch útoku - od brejku po obídenie bránky
       - Akcia sa vyberá podľa skutočného početného stavu, brankárov a počtu asistencií (5 na 5, 6 na 5 s prázdnou bránkou, presilovka 5 na 3 a ďalšie)
-      - Šanca končí podľa skutočnej strely - zákrokom, dorážkou alebo strelou mimo bránku - a obrancovia sa v záberoch snažia akciu zastaviť
+      - Šanca končí podľa skutočnej strely - zákrokom, dorážkou alebo strelou mimo bránku - a obrancovia sa v záberoch snažia akciu zastaviť, aj zákrokom hokejkou
       - Zábery vznikajú vo vlastnom editore animácií vytvorenom pre tento projekt
   - title: Hráč ako dlhodobý systém
     text: >-
@@ -70,7 +70,7 @@ areas:
       - Na každého hráča 3 pokusy; po odmietnutí sa manažér dozvie len približne, ako ďaleko bola ponuka od hráčovej predstavy
       - Zohratosť vzniká medzi konkrétnymi dvojicami spoluhráčov na ľade - rastie so spoločnými minútami a bez nich slabne; popri atribútoch, vhodnosti taktiky, skúsenostiach a stave hráčov je ďalšou časťou sily formácie (podľa plánu od 5. sezóny)
       - Hľadanie na trhu ponúkne až päť kariet, o ktoré môžu súperiť aj ostatní manažéri
-      - Prestupový trh s vyvolávacou cenou 80-110 %, 8-minútovou aukciou po prvom príhode a 90-sekundovým predĺžením
+      - Prestupový trh s vyvolávacou cenou 80-110 % a aukciou najmenej 24 hodín od vystavenia a 30 minút po prvom príhode; príhoz v posledných 5 minútach vráti zostávajúci čas na 5 minút
       - Dve meny - Flow na prevádzku klubu, Gold Pucks na trh, skauting a juniorov
       - Jeden sponzor na peniaze a jeden na gold pucky za sezónu, každý vybraný z troch druhov ponúk
       - Aréna so stavom a opravami a personál - tréneri, zdravotníci, skauting, vedenie a rozvoj hráčov
@@ -83,7 +83,7 @@ areas:
       - Ligy po 12 tímoch, každý s každým štyrikrát - 44 ligových zápasov
       - Play-off - štvrťfinále na dve víťazstvá, semifinále a finále na jeden zápas
       - Elite liga - 24 tímov, 6 kôl švajčiarskym systémom, najlepších 16 do play-off, v rovnakom kalendári ako liga
-      - Rapid liga - 4 tímy, každý s každým, odohrá sa okamžite, bez únavy, zranení a vplyvu na ligové štatistiky
+      - Rapid liga - 4 tímy, každý s každým v troch vylosovaných kolách, hraná naživo dvakrát rýchlejšie než ligový zápas, celá zhruba za štvrť hodiny, bez únavy, zranení a vplyvu na ligové štatistiky
       - Dôležitosť zápasu vychádza zo skutočnej situácie v tabuľke a pre každý tím môže byť iná
       - Plán postupného odomykania podľa sezón klubu - 2. Elite a podpis juniorov, 3. herné predpoklady (talent, profesionalita, odolnosť voči zraneniu, disciplína, mentalita) a voliteľné výdavky, 4. ambícia, lojalita a vyjednávanie zmlúv, 5. zohratosť formácií; od 3. sezóny len po aktívnych sezónach s prihlásením aspoň v 14 herných dňoch z 21. Testovacia verzia odomyká rýchlejšie, v 2. a 3. sezóne
   - title: Kalibrácia simulácie
@@ -91,7 +91,7 @@ areas:
       Zápasový engine je kalibrovaný na dlhodobé priemery skutočného hokeja a overovaný dlhými
       simuláciami.
     facts:
-      - Ciele na tím a zápas - zhruba 29 striel na bránku, 3,1 gólu, úspešnosť zákrokov 89,7 %, 2,8 presilovky
+      - Ciele na tím a zápas - zhruba 30 striel na bránku, 3,1 gólu, úspešnosť zákrokov 89,7 %, 2,8 presilovky
       - Samostatné kontroly rozdielu sily tímov, vplyvu brankára, rizika, divákov, formy, únavy, zohratosti a vhodnosti taktiky
       - Pätnásťsezónne simulácie strážia, aby vývoj, mentalita a disciplína neutekali
       - Rovnaký zápas sa z uložených snapshotov prehrá za rovnakých podmienok
@@ -268,7 +268,7 @@ počtu asistencií.
 ### Kvalita a overovanie
 
 Jeden vývojár nemá k dispozícii QA tím, preto je overovanie súčasťou samotného projektu. Server má
-viac než 900 automatizovaných testovacích prípadov, zápasový engine sa kontroluje kalibračnými behmi cez tisíce zápasov
+viac než 1 500 automatizovaných testovacích prípadov, zápasový engine sa kontroluje kalibračnými behmi cez tisíce zápasov
 a viacsezónnymi simuláciami a botie kluby zapĺňajú ligy a vytvárajú záťaž. Cieľom je, aby sa každá
 zmena dala overiť objektívne, nielen hraním. Texty nápovedy v aplikácii sa navyše porovnávajú s tým, čo
 server skutočne robí - audit v októbri 2026 našiel a opravil 14 nesúladov vo všetkých desiatich jazykoch. V novembri

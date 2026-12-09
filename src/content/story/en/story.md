@@ -1,6 +1,6 @@
 ---
 title: The story of Ice Flow
-description: How Ice Flow, an online ice hockey manager for mobile, was designed and built by one developer working with AI between April and November 2026.
+description: How Ice Flow, an online ice hockey manager for mobile, was designed and built by one developer working with AI between April and December 2026.
 lead: >-
   Ice Flow: Hockey Manager is an online ice hockey management game for mobile, developed by a single person.
   Except for part of the graphics, which was finished in Photoshop, roughly 99 % of the work - game
@@ -10,20 +10,20 @@ lead: >-
 stats:
   - value: '1'
     label: developer
-  - value: '7'
-    label: months of development, April - November 2026
+  - value: '8'
+    label: months of development, April - December 2026
   - value: '4'
     label: codebases - engine prototype, server, mobile app, animation editor
-  - value: '2,000+'
+  - value: '2,600+'
     label: commits
-  - value: '~290,000'
+  - value: '~370,000'
     label: lines of code
   - value: '11'
     label: languages in the app and on the web
 storyTitle: How it was built
 areasTitle: What the game contains
 areasIntro: >-
-  An overview of the main systems as of November 2026. Numbers are the current game settings and
+  An overview of the main systems as of December 2026. Numbers are the current game settings and
   may change during balancing.
 areas:
   - title: Live coaching
@@ -44,9 +44,9 @@ areas:
       events. They are not a physical replay, but they keep the game context.
     facts:
       - All goals plus additional chances, spread evenly through the match
-      - 71 different scoring plays in 194 clips, in six kinds of attack - from a break to a wrap-around
+      - Over 100 different scoring plays in 320 clips, in six kinds of attack - from a break to a wrap-around
       - The play is picked by the real manpower, goalies and number of assists (5v5, 6v5 empty net, 5v3 power play and others)
-      - A chance ends as the real shot did - a save, a rebound or a miss - and defenders try to stop the play
+      - A chance ends as the real shot did - a save, a rebound or a miss - and defenders try to stop the play, stick checks included
       - Clips are authored in a dedicated animation editor built for the project
   - title: Players as long-term systems
     text: >-
@@ -70,7 +70,7 @@ areas:
       - 3 attempts per player; a refused offer tells the manager only roughly how far it was from what the player wants
       - Chemistry builds between specific pairs of teammates on the ice - it grows with minutes played together and fades without them; next to attributes, tactic fit, experience and the players' condition it is another part of a line's strength (from season 5 by the plan)
       - A market search deals up to five cards that other managers can bid on too
-      - Transfer market with asking prices of 80-110 %, an 8-minute auction after the first bid and a 90-second soft close
+      - Transfer market with asking prices of 80-110 % and auctions lasting at least 24 hours from listing and 30 minutes after the first bid; a bid in the last 5 minutes resets the clock to 5 minutes
       - Two currencies - Flow for running the club, Gold Pucks for the market, scouting and juniors
       - One cash and one gold-puck sponsor a season, each chosen from three kinds of offer
       - Arena with condition and repairs, and staff - coaching, medical, scouting, front office, player development
@@ -84,7 +84,7 @@ areas:
       - 12-team leagues, everyone plays everyone four times - 44 league games
       - Playoffs - quarter-finals to two wins, semi-final and final as single games
       - Elite league - 24 teams, 6 Swiss-system rounds, top 16 to the playoff, on the same calendar as the league
-      - Rapid league - 4 teams, round robin, played instantly, with no fatigue, injuries or effect on league statistics
+      - Rapid league - 4 teams, round robin in three drawn rounds, played live at twice league speed, about a quarter of an hour in all, with no fatigue, injuries or effect on league statistics
       - Match importance comes from the real table situation and can differ for each team
       - Planned gradual unlocks by the club's season - 2. Elite and signing juniors, 3. playing traits (talent, professionalism, injury resistance, discipline, mentality) and optional expenses, 4. ambition, loyalty and contract negotiation, 5. line chemistry; from season 3 only after active seasons, with logins on at least 14 game days out of 21. The test version unlocks faster, in seasons 2 and 3
   - title: Simulation calibration
@@ -92,7 +92,7 @@ areas:
       The match engine is calibrated against long-term real-world hockey averages and checked over
       long simulated runs.
     facts:
-      - Targets per team and game - about 29 shots on goal, 3.1 goals, 89.7 % save percentage, 2.8 power plays
+      - Targets per team and game - about 30 shots on goal, 3.1 goals, 89.7 % save percentage, 2.8 power plays
       - Separate checks for the gap in team strength, goalie impact, risk, crowd, form, fatigue, chemistry and tactic fit
       - 15-season runs check that development, mentality and discipline do not drift
       - The same match is replayed under the same conditions from stored snapshots
@@ -272,7 +272,7 @@ situation and the number of assists.
 ### Quality and verification
 
 With one developer there is no QA team, so verification is built into the project itself. The
-server has more than 900 automated test cases, the match engine is checked by calibration runs over
+server has more than 1,500 automated test cases, the match engine is checked by calibration runs over
 thousands of matches and by multi-season simulations, and bot clubs fill the leagues and generate
 load. The help texts in the app are also checked against what the server actually does - the
 audit in October 2026 found and corrected 14 mismatches across all ten languages. In November an
