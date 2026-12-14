@@ -34,7 +34,7 @@ areas:
       - Four full lines, a starting and backup goalie, two power-play and two penalty-kill units
       - 6 offensive and 6 defensive tactics plus 5 risk levels, set per line
       - Energy drains during a shift and recovers on the bench; accumulated fatigue limits starting energy
-      - Line changes, line mixing, goalie pull and special teams can be changed during play, overtime included
+      - Line changes, line mixing and special teams can be changed in overtime too. A manual goalie pull is available in the last five minutes of the third period when trailing by one to three goals.
       - Delayed penalties, 3-on-3 overtime and empty net are modelled as real game states
       - Match state is pushed from the server every second over SSE
       - The manager's presence at the live match - from the warm-up and intermissions too - gives the team a small edge

@@ -12,8 +12,7 @@ Effective from: <mark class="todo">DATE</mark>
 Ice Flow: Hockey Manager ("the game") is run by <mark class="todo">NAME OR COMPANY, ADDRESS, COMPANY ID</mark>
 ("we"). Contact: <mark class="todo">E-MAIL</mark>.
 
-By creating an account you agree to these terms. How we handle personal data is described in the
-[privacy policy](../privacy/).
+Before creating an account, you explicitly accept the game terms and public-name rules. The [privacy policy](../privacy/) describes how personal data is handled.
 
 ## 2. Your account
 - You sign in with a Google account; the game has no passwords of its own.
@@ -62,9 +61,7 @@ right of withdrawal; the "Support the game" gift and what it gives.</mark>
 - We may end the game. We will announce it at least <mark class="todo">NUMBER</mark> days ahead.
 
 ## 7. Ending your account
-You can stop playing at any time. You can delete your account in the app with Delete account. We then
-delete your e-mail, Google sign-in, photo and nickname and sign you out on every device; your club
-plays out the season as a bot and is no longer yours. Deletion cannot be undone.
+You can stop playing at any time. To remove the account, choose **Delete account** in the app. We remove the Google sign-in link and your nickname and end your game sessions. Your club plays out the season as a bot and is no longer yours. Deletion cannot be undone.
 
 ## 8. Intellectual property
 The game - its software, crests, graphics, texts and the Ice Flow name and logo - belongs to us or
@@ -83,5 +80,4 @@ them.
 
 ## 11. Law and disputes
 These terms are governed by Czech law, without depriving consumers of the protection of the law of
-the country where they live. A consumer may also use out-of-court dispute resolution - in Czechia
-the Czech Trade Inspection Authority (www.coi.cz) - or the EU online dispute resolution platform.
+the country where they live. Consumers may also use out-of-court dispute resolution, for example [the Czech Trade Inspection Authority](https://coi.gov.cz/informace-o-adr/) in Czechia.

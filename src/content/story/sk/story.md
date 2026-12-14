@@ -34,7 +34,7 @@ areas:
       - Štyri kompletné formácie, základný a náhradný brankár, dve presilovkové a dve oslabovacie formácie
       - 6 útočných a 6 obranných taktík a 5 úrovní rizika, nastaviteľné pre každú formáciu
       - Energia počas striedania klesá a na striedačke sa obnovuje; nahromadená únava obmedzuje štartovú energiu
-      - Striedanie, miešanie formácií, odvolanie brankára a špeciálne formácie sa dajú meniť počas hry, aj v predĺžení
+      - Striedanie, miešanie formácií a špeciálne formácie sa dajú meniť aj v predĺžení. Ručné odvolanie brankára je dostupné v posledných piatich minútach tretej tretiny pri strate jedného až troch gólov.
       - Oneskorené vylúčenie, predĺženie 3 na 3 a prázdna bránka sú skutočné herné stavy
       - Stav zápasu posiela server každú sekundu cez SSE
       - Prítomnosť manažéra pri živom zápase - aj od rozcvičky a počas prestávok - dáva tímu malú výhodu

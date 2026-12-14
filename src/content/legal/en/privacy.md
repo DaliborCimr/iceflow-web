@@ -12,13 +12,13 @@ The controller is <mark class="todo">NAME OR COMPANY, ADDRESS, COMPANY ID</mark>
 Contact for privacy questions: <mark class="todo">E-MAIL</mark>.
 
 ## 2. What data we process
-Google account. You sign in with your Google account. Google gives us the account's identifier, your e-mail address (verified ones only) and a link to your profile picture; we refresh the e-mail and the link at every sign-in. We also store when the account was created and when you last signed in. We store no passwords – the game has none.
+Google account. You sign in with Google. We use your Google account identifier to link your game account. We do not store your Google e-mail or profile picture from sign-in. We store the account creation and last sign-in times, and a record of the versions of the terms and public-name rules you accepted. The game has no password of its own.
 
 Game profile. Your club's name, your manager nickname (up to 20 characters), your club's nationality (a game setting, not your real citizenship), the club's crest and colours, and everything the game creates: squad, matches, finances, challenges, purchases with in-game stars and in-game news.
 
 Device. While notifications are on, we store the token Firebase Cloud Messaging delivers them to and the device platform.
 
-Technical data. After sign-in you get a random access token valid for 24 hours. The server's operating logs hold a request identifier, the club identifier, the request's address, its result and any error, so we can trace a problem you report. We use IP addresses only on the interface for computer-run clubs, where we keep one for 5 minutes to stop password guessing. <mark class="todo">TO COMPLETE: what the hosting and CDN log, IP addresses in particular</mark>.
+Technical data. Following sign-in you get a random, time-limited access token. Server operating logs help diagnose problems. For rate limits on sign-in and registration the server temporarily uses a fingerprint of the network address it sees. <mark class="todo">TO COMPLETE: operating log scope and retention, hosting and CDN data</mark>.
 
 On your device. The app keeps the access token, your club registration details, the language and your settings (sounds, notifications, appearance) on the phone.
 
@@ -26,11 +26,11 @@ What we do not collect: no analytics or crash reporting, no advertising identifi
 
 ## 3. Why we use your data and on what basis
 - Account, sign-in and the game – performance of a contract (the game's terms), Art. 6(1)(b) GDPR.
-- Notifications – your consent, Art. 6(1)(a) GDPR. You give it in the phone's system prompt and can withdraw it at any time in the game's Settings or the phone's settings.
+- Notifications – your consent, Art. 6(1)(a) GDPR. You can opt in within the game if notifications are also allowed in your device settings. You can turn them off again in the game.
 - Security and fixing errors – our legitimate interest in a secure, working service, Art. 6(1)(f) GDPR.
 
 ## 4. Who receives your data
-- Google LLC – Google sign-in and notification delivery (Firebase Cloud Messaging). The app loads your profile picture straight from Google's servers. Google may process data in the USA; the transfer relies on the Standard Contractual Clauses and the EU–US Data Privacy Framework.
+- Google – Google sign-in and Firebase Cloud Messaging for notifications if you turn them on. <mark class="todo">Verify exact providers and international transfer arrangements before publication.</mark>
 - <mark class="todo">HOSTING, DATABASE AND CDN PROVIDER, COUNTRY</mark> – running the server and storing the data.
 - Other players see your club's name, crest and colours (tables, matches, transfers).
 We do not sell your data or use it for advertising.
@@ -44,7 +44,7 @@ We do not sell your data or use it for advertising.
 - Operating logs: <mark class="todo">TO COMPLETE</mark>.
 
 ## 6. Your rights
-You have the right to access, rectify and erase your data, to restrict its processing and to data portability, to object to processing based on legitimate interest, and to withdraw consent at any time. Send requests to <mark class="todo">E-MAIL</mark>. Deleting your account: <mark class="todo">TO COMPLETE – by e-mail request for now; the app stores require deletion inside the app</mark>. You also have the right to lodge a complaint with a supervisory authority; in Czechia that is the Office for Personal Data Protection (www.uoou.gov.cz).
+You have the right to access, rectify and erase your data, to restrict its processing and to data portability, to object to processing based on legitimate interest, and to withdraw consent at any time. Send requests to <mark class="todo">E-MAIL</mark>. To delete your account, use **Delete account** in the game account settings. <mark class="todo">Add a public contact outside the app before release.</mark> You also have the right to lodge a complaint with a supervisory authority; in Czechia that is the Office for Personal Data Protection (www.uoou.gov.cz).
 
 ## 7. Children
 <mark class="todo">TO COMPLETE: the minimum age the game is meant for; in Czechia the age of consent for online services is 15</mark>.

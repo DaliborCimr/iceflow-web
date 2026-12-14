@@ -83,7 +83,7 @@ const chips = [
       loop
       playsinline
       preload="none"
-      data-trailer
+      data-autoplay
     ></video>
   </section>
 
@@ -138,14 +138,7 @@ const chips = [
 </Base>
 
 <script>
-  // The trailer plays by itself while half of it is on screen (never with reduced motion).
-  const trailer = document.querySelector<HTMLVideoElement>('video[data-trailer]');
-  if (trailer && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    new IntersectionObserver(
-      ([entry]) => (entry.isIntersecting ? trailer.play().catch(() => {}) : trailer.pause()),
-      { threshold: 0.5 },
-    ).observe(trailer);
-  }
+  import '../../scripts/visibleVideos';
 </script>
 
 <style>
