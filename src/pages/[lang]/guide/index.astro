@@ -52,13 +52,13 @@ const items = await getGuide(lang);
     margin: 0;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
     gap: 12px;
   }
 
   .cards a {
     display: grid;
-    grid-template-columns: 40px 1fr;
+    grid-template-columns: 40px minmax(0, 1fr);
     gap: 12px;
     height: 100%;
     padding: 14px 16px;
@@ -87,6 +87,7 @@ const items = await getGuide(lang);
   }
 
   .text {
+    overflow-wrap: anywhere;
     display: flex;
     flex-direction: column;
     gap: 2px;

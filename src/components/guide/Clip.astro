@@ -26,20 +26,7 @@ const posterImage = await getImage({ src: still.default, width: 1200 });
 </figure>
 
 <script>
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!reduced && 'IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          const video = entry.target as HTMLVideoElement;
-          if (entry.isIntersecting) video.play().catch(() => {});
-          else video.pause();
-        }
-      },
-      { threshold: 0.5 },
-    );
-    document.querySelectorAll<HTMLVideoElement>('video[data-autoplay]').forEach((v) => observer.observe(v));
-  }
+  import '../../scripts/visibleVideos';
 </script>
 
 <style>

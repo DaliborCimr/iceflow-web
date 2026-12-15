@@ -39,9 +39,9 @@ Jak jsou pravděpodobnosti naladěné proti skutečnému hokeji, ukazuje stránk
 V zápase vychází síla týmu hlavně z atributů jeho hráčů, ale také z formy, energie, taktiky a toho,
 jak hráčům sedí, ze sehranosti, mentality a domácího prostředí. Graf izoluje atributy: ukazuje, jak
 často tým vyhraje, když má **každý atribut každého hráče včetně brankářů vyšší o daný počet bodů**
-než soupeř, s výchozí taktikou a vším ostatním stejným. Je to jedno přesné měření na 40 000
-zápasech pro každý rozdíl, ne průměr různých nastavení - ve skutečném zápase ostatní vlivy šance
-kolem těchto hodnot posouvají.
+než soupeř, s výchozí taktikou a vším ostatním stejným. Graf vychází z výsledků 80 000 zápasů
+vyrovnaných týmů a 40 000 zápasů pro každý nenulový rozdíl. V reálném zápase mohou ostatní vlivy
+šance změnit.
 
 <StrengthChart />
 
@@ -62,11 +62,14 @@ zápasy ze tří, o deset bodů zhruba čtyři z pěti. Další čísla jsou na 
     ze zápasu do zápasu.
   </Rule>
   <Rule icon="bolt" title="Přesilovka: PP1 a PP2">
-    Dvě pětky - tři útočníci, obránce a volné místo. Na led jde pětka s nejvíc energie. Proti dvěma
-    trestům hraje celá; při 4 na 3 jeden hráč vynechá.
+    Dvě pětky: tři útočníci, obránce a místo pro dalšího útočníka nebo obránce. Při hře 5 na 3
+    nastoupí všech pět, při 4 na 3 jeden hráč vynechá. Při automatickém výběru má přednost PP1.
+    PP2 začne jen při náskoku větším než 15 bodů v průměrné energii dostupných hráčů.
   </Rule>
   <Rule icon="shield" title="Oslabení: PK1 a PK2">
-    Dvě čtveřice - dva útočníci a dva obránci. Při oslabení o dva hrají oba obránci a první útočník.
+    Dvě čtveřice: dva útočníci a dva obránci. Ve třech hrají oba obránci a první útočník.
+    Stejně jako v přesilovce má při automatickém výběru přednost PK1, pokud průměrná energie
+    dostupných hráčů PK2 není vyšší o víc než 15 bodů.
   </Rule>
   <Rule icon="groups_2" title="4 na 4 a 3 na 3">
     Když jsou oslabené obě strany, formace se zmenší na dva obránce a dva útočníky, nebo dva útočníky
@@ -174,9 +177,9 @@ tabulkami a které typy hráčů se ke které taktice hodí, ukazuje stránka [T
 <Rules>
   <Rule icon="search" title="Skauting soupeře">
     Jednou na zápas, pro tvůj příští ligový zápas nebo zápas Elite série. Před skautingem jsou
-    ratingy soupeřových formací otazníky. Skauting ukáže odhad formací, které by soupeř nasadil,
-    včetně automatických náhrad nedostupných hráčů, a report z až pěti posledních zápasů.
-    Soupeř může sestavu před začátkem ještě změnit.
+    ratingy soupeřových formací otazníky. Po skautingu uvidíš průměry z jeho uložené sestavy
+    včetně zraněných hráčů. Případné náhrady může skaut uvést zvlášť ve zprávě. Ta vychází
+    i z posledních až pěti zápasů. Soupeř ještě může sestavu před zápasem změnit.
   </Rule>
   <Rule icon="military_tech" title="Bonus za přípravu">
     Skauting dá tvému týmu na ten zápas i malý bonus, který roste s profesionálním skautingem.

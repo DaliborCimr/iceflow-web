@@ -12,13 +12,13 @@ Prevádzkovateľom osobných údajov je <mark class="todo">MENO ALEBO FIRMA, ADR
 Kontakt na otázky k osobným údajom: <mark class="todo">E-MAIL</mark>.
 
 ## 2. Aké údaje spracúvame
-Účet Google. Do hry sa prihlasuješ účtom Google. Od Googlu dostaneme jeho identifikátor účtu, e-mailovú adresu (len overenú) a odkaz na profilovú fotku; e-mail a odkaz obnovujeme pri každom prihlásení. Ukladáme aj to, kedy bol účet založený a kedy si sa naposledy prihlásil. Heslá neukladáme – hra žiadne nemá.
+Účet Google. Do hry sa prihlasuješ účtom Google. Na prepojenie herného účtu používame identifikátor účtu od Googlu. Pri prihlásení si neukladáme e-mail ani profilovú fotografiu. Ukladáme čas založenia a posledného prihlásenia a záznam o prijatí verzie podmienok a pravidiel verejných mien. Hra vlastné heslá nemá.
 
 Herný profil. Názov klubu, prezývka manažéra (najviac 20 znakov), národnosť klubu (herné nastavenie, nie tvoja skutočná štátna príslušnosť), logo a farby klubu a všetko, čo v hre vzniká: súpiska, zápasy, financie, výzvy, nákupy za herné hviezdy a herné správy.
 
 Zariadenie. Keď máš zapnuté notifikácie, ukladáme token, na ktorý služba Firebase Cloud Messaging doručuje správy, a platformu zariadenia.
 
-Technické údaje. Po prihlásení dostaneš náhodný prístupový token platný 24 hodín. Prevádzkové záznamy servera obsahujú identifikátor požiadavky, identifikátor klubu, adresu požiadavky, jej výsledok a prípadnú chybu, aby sme mohli dohľadať problém, ktorý nahlásiš. IP adresu používame len pri rozhraní pre počítačom riadené kluby, kde ju na 5 minút uložíme ako ochranu proti skúšaniu hesiel. <mark class="todo">DOPLNIŤ: čo zaznamenáva hosting a CDN, najmä IP adresy</mark>.
+Technické údaje. Po prihlásení dostaneš náhodný prístupový token s obmedzenou platnosťou. Prevádzkové záznamy servera pomáhajú hľadať chyby. Pri obmedzovaní príliš častých pokusov o prihlásenie a registráciu server dočasne používa odtlačok sieťovej adresy, ktorú vidí. <mark class="todo">DOPLNIŤ: rozsah a dobu uchovania prevádzkových záznamov, údaje hostingu a CDN</mark>.
 
 V tvojom zariadení. Aplikácia si v telefóne ukladá prístupový token, údaje z registrácie klubu, jazyk a nastavenia (zvuky, notifikácie, vzhľad).
 
@@ -26,11 +26,11 @@ V tvojom zariadení. Aplikácia si v telefóne ukladá prístupový token, údaj
 
 ## 3. Na čo údaje používame a na akom základe
 - Účet, prihlásenie a hra – plnenie zmluvy (podmienok hry), čl. 6 ods. 1 písm. b) GDPR.
-- Notifikácie – tvoj súhlas, čl. 6 ods. 1 písm. a) GDPR. Udelíš ho v systémovej otázke telefónu a kedykoľvek ho odvoláš v Nastaveniach hry alebo v nastaveniach telefónu.
+- Notifikácie – tvoj súhlas, čl. 6 ods. 1 písm. a) GDPR. Notifikácie môžeš zapnúť v aplikácii, ak sú povolené aj v systéme. V aplikácii ich môžeš znova vypnúť.
 - Bezpečnosť a hľadanie chýb – oprávnený záujem na bezpečnej a funkčnej prevádzke, čl. 6 ods. 1 písm. f) GDPR.
 
 ## 4. Komu údaje odovzdávame
-- Google LLC – prihlásenie účtom Google a doručovanie notifikácií (Firebase Cloud Messaging). Profilovú fotku načítava aplikácia priamo zo serverov Googlu. Google môže údaje spracúvať aj v USA; prenos je zabezpečený štandardnými zmluvnými doložkami a rámcom EÚ – USA pre ochranu osobných údajov.
+- Google – prihlásenie cez Google a Firebase Cloud Messaging na oznámenia, ak ich zapneš. <mark class="todo">Pred zverejnením overiť presných dodávateľov a podmienky medzinárodného prenosu.</mark>
 - <mark class="todo">POSKYTOVATEĽ HOSTINGU, DATABÁZY A CDN, KRAJINA</mark> – prevádzka servera a ukladanie dát.
 - Ostatní hráči vidia názov, logo a farby tvojho klubu (tabuľky, zápasy, prestupy).
 Údaje nepredávame a nepoužívame na reklamu.
@@ -44,7 +44,7 @@ V tvojom zariadení. Aplikácia si v telefóne ukladá prístupový token, údaj
 - Prevádzkové záznamy: <mark class="todo">DOPLNIŤ</mark>.
 
 ## 6. Tvoje práva
-Máš právo na prístup k svojim údajom, ich opravu, vymazanie, obmedzenie spracúvania a prenosnosť, právo namietať proti spracúvaniu na základe oprávneného záujmu a právo kedykoľvek odvolať súhlas. Žiadosť pošli na <mark class="todo">E-MAIL</mark>. Vymazanie účtu: <mark class="todo">DOPLNIŤ – zatiaľ na žiadosť e-mailom; obchody s aplikáciami vyžadujú mazanie priamo v aplikácii</mark>. Máš tiež právo podať sťažnosť dozornému orgánu – v Česku Úradu pre ochranu osobných údajov (www.uoou.gov.cz), na Slovensku Úradu na ochranu osobných údajov SR (dataprotection.gov.sk).
+Máš právo na prístup k svojim údajom, ich opravu, vymazanie, obmedzenie spracúvania a prenosnosť, právo namietať proti spracúvaniu na základe oprávneného záujmu a právo kedykoľvek odvolať súhlas. Žiadosť pošli na <mark class="todo">E-MAIL</mark>. Účet môžeš odstrániť v nastaveniach herného účtu voľbou **Zmazať účet**. <mark class="todo">Pred vydaním doplniť verejný kontakt mimo aplikácie.</mark> Máš tiež právo podať sťažnosť dozornému orgánu – v Česku Úradu pre ochranu osobných údajov (www.uoou.gov.cz), na Slovensku Úradu na ochranu osobných údajov SR (dataprotection.gov.sk).
 
 ## 7. Deti
 <mark class="todo">DOPLNIŤ: od koľkých rokov je hra určená; na Slovensku platí pre súhlas so službami informačnej spoločnosti hranica 16 rokov, v Česku 15 rokov</mark>.

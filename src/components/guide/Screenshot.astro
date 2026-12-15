@@ -5,6 +5,7 @@
 // player "Name Surname", so nothing shows a real or generated name.
 import { Image, getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
+import { useTranslations, type Locale } from '../../i18n/ui';
 
 interface Props {
   name: string;
@@ -17,6 +18,7 @@ interface Props {
 }
 
 const { name, alt, caption, bare = false, sizes = '(max-width: 800px) 100vw, 760px', loading = 'lazy' } = Astro.props;
+const t = useTranslations(Astro.params.lang as Locale);
 const images = import.meta.glob<{ default: ImageMetadata }>('../../assets/screens/en/*.webp', { eager: true });
 const src = images[`../../assets/screens/en/${name}.webp`];
 if (!src) throw new Error(`Missing screenshot "${name}"`);
@@ -24,7 +26,7 @@ const full = await getImage({ src: src.default, width: Math.min(src.default.widt
 ---
 
 <figure class:list={['shot', { bare }]}>
-  <a href={full.src} class="zoom" data-lightbox aria-label={alt}>
+  <a href={full.src} class="zoom" data-lightbox data-close-label={t('guide.closeImage')} aria-label={alt}>
     <Image src={src.default} alt={alt} widths={[640, 960, 1440]} sizes={sizes} loading={loading} />
   </a>
   {caption && !bare && <figcaption>{caption}</figcaption>}
@@ -39,7 +41,7 @@ const full = await getImage({ src: src.default, width: Math.min(src.default.widt
     dialog = document.createElement('dialog');
     dialog.className = 'lightbox';
     dialog.innerHTML =
-      '<button type="button" class="lightbox-close" aria-label="Close">&times;</button><img alt="" /><p class="lightbox-caption"></p>';
+      '<button type="button" class="lightbox-close">&times;</button><img alt="" /><p class="lightbox-caption"></p>';
     dialog.addEventListener('click', () => dialog!.close());
     dialog.addEventListener('close', () => document.documentElement.classList.remove('lightbox-open'));
     document.body.append(dialog);
@@ -51,11 +53,15 @@ const full = await getImage({ src: src.default, width: Math.min(src.default.widt
     if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return;
     event.preventDefault();
     const dialog = lightbox();
+    dialog.querySelector('.lightbox-close')!.setAttribute('aria-label', link.dataset.closeLabel!);
     const img = dialog.querySelector('img')!;
     img.src = link.href;
     img.alt = link.getAttribute('aria-label') ?? '';
-    dialog.querySelector('.lightbox-caption')!.textContent =
-      link.closest('figure')?.querySelector('figcaption')?.textContent ?? '';
+    const caption = link.closest('figure')?.querySelector('figcaption')?.textContent?.trim() ?? '';
+    dialog.querySelector('.lightbox-caption')!.textContent = caption;
+    // The accessible name belongs to the dialog, not just its child image.
+    // Label it again on every open: the same dialog serves all screenshots.
+    dialog.setAttribute('aria-label', img.alt.trim() || caption || link.href);
     document.documentElement.classList.add('lightbox-open');
     dialog.showModal();
   });

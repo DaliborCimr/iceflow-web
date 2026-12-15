@@ -1,17 +1,14 @@
 ---
-// Win share of the stronger team by how many points higher every attribute of its players
-// is. Measured: calibration run of engine e60b4955 (2026-11-10), 40,000 matches per gap,
-// 80,000 for equal teams.
+// Use the very same final scores as GoalDiffChart. Bucket 10 means a tie;
+// indices 11..20 are wins for the first team, including any overtime or shootout.
+import histogram from '../../data/goal-diff.json';
 import { defaultLocale, type Locale } from '../../i18n/ui';
 
-const data = [
-  { gap: 0, win: 50.1 },
-  { gap: 5, win: 68.1 },
-  { gap: 10, win: 78.6 },
-  { gap: 15, win: 85.4 },
-  { gap: 20, win: 89.9 },
-  { gap: 50, win: 99.9 },
-];
+const data = histogram.points.map(({ gap, counts }) => {
+  const games = counts.reduce((sum, n) => sum + n, 0);
+  const wins = counts.slice(11).reduce((sum, n) => sum + n, 0);
+  return { gap, win: 100 * wins / games };
+});
 
 const labels = {
   en: {

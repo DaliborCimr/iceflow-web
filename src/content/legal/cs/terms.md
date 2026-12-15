@@ -12,8 +12,7 @@ updated: 2026-11-12
 Hru Ice Flow: Hockey Manager („hra“) provozuje <mark class="todo">JMÉNO NEBO FIRMA, ADRESA, IČO</mark>
 („my“). Kontakt: <mark class="todo">E-MAIL</mark>.
 
-Založením účtu s těmito podmínkami souhlasíš. Jak zacházíme s osobními údaji, popisují
-[zásady ochrany osobních údajů](../privacy/).
+Před vytvořením účtu výslovně potvrdíš podmínky hry a pravidla veřejných jmen. Jak zacházíme s osobními údaji, popisují [zásady ochrany osobních údajů](../privacy/).
 
 ## 2. Tvůj účet
 - Přihlašuješ se účtem Google; hra vlastní hesla nemá.
@@ -61,9 +60,7 @@ hru“ a co za něj hráč dostane.</mark>
 - Provoz hry můžeme ukončit; oznámíme to nejméně <mark class="todo">POČET</mark> dní předem.
 
 ## 7. Zrušení účtu
-Hrát můžeš kdykoli přestat. Účet smažeš v aplikaci tlačítkem Smazat účet. Smažeme pak tvůj
-e-mail, přihlášení Google, fotku a přezdívku a odhlásíme tě na všech zařízeních; klub dohraje
-sezónu jako bot a už není tvůj. Smazání nejde vrátit.
+Přestat hrát můžeš kdykoli. Účet odstraníš v aplikaci volbou **Smazat účet**. Odebereme vazbu na přihlášení Google i přezdívku a ukončíme tvé herní relace. Tvůj klub dohraje sezónu jako bot a přestane ti patřit. Výmaz nelze vrátit.
 
 ## 8. Duševní vlastnictví
 Hra - její software, loga, grafika, texty a název a logo Ice Flow - patří nám nebo těm, od koho máme
@@ -81,5 +78,4 @@ předem; když budeš po jejich účinnosti hrát dál, přijímáš je.
 
 ## 11. Rozhodné právo a spory
 Podmínky se řídí českým právem; spotřebitel tím nepřichází o ochranu podle práva země, kde žije.
-Spotřebitel může využít i mimosoudní řešení sporů - v Česku Českou obchodní inspekci (www.coi.cz) -
-nebo platformu EU pro řešení sporů online.
+Spotřebitel může využít i mimosoudní řešení sporů, v Česku například [Českou obchodní inspekci](https://coi.gov.cz/informace-o-adr/).

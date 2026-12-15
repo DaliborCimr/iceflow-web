@@ -12,8 +12,7 @@ updated: 2026-11-12
 Hru Ice Flow: Hockey Manager („hra“) prevádzkuje <mark class="todo">MENO ALEBO FIRMA, ADRESA, IČO</mark>
 („my“). Kontakt: <mark class="todo">E-MAIL</mark>.
 
-Založením účtu s týmito podmienkami súhlasíš. Ako zaobchádzame s osobnými údajmi, opisujú
-[zásady ochrany osobných údajov](../privacy/).
+Pred vytvorením účtu výslovne prijímaš podmienky hry a pravidlá verejných mien. Spracúvanie osobných údajov opisujú [zásady ochrany osobných údajov](../privacy/).
 
 ## 2. Tvoj účet
 - Prihlasuješ sa účtom Google; hra vlastné heslá nemá.
@@ -61,9 +60,7 @@ hru“ a čo zaň hráč dostane.</mark>
 - Prevádzku hry môžeme ukončiť; oznámime to najmenej <mark class="todo">POČET</mark> dní vopred.
 
 ## 7. Zrušenie účtu
-Hrať môžeš kedykoľvek prestať. Účet zmažeš v aplikácii tlačidlom Zmazať účet. Zmažeme potom tvoj
-e-mail, prihlásenie Google, fotku a prezývku a odhlásime ťa na všetkých zariadeniach; klub dohrá
-sezónu ako bot a už nie je tvoj. Zmazanie sa nedá vrátiť.
+Prestať hrať môžeš kedykoľvek. Účet odstrániš v aplikácii voľbou **Zmazať účet**. Odstránime prepojenie na prihlásenie cez Google aj prezývku a ukončíme herné relácie. Klub dohrá sezónu ako bot a prestane ti patriť. Vymazanie sa nedá vrátiť.
 
 ## 8. Duševné vlastníctvo
 Hra - jej softvér, logá, grafika, texty a názov a logo Ice Flow - patrí nám alebo tým, od ktorých máme
@@ -81,5 +78,4 @@ vopred; keď budeš po ich účinnosti hrať ďalej, prijímaš ich.
 
 ## 11. Rozhodné právo a spory
 Podmienky sa riadia českým právom; spotrebiteľ tým neprichádza o ochranu podľa práva krajiny, kde žije.
-Spotrebiteľ môže využiť aj mimosúdne riešenie sporov - v Česku Českú obchodnú inšpekciu (www.coi.cz),
-na Slovensku Slovenskú obchodnú inšpekciu (www.soi.sk) - alebo platformu EÚ na riešenie sporov online.
+Spotrebiteľ môže využiť aj mimosúdne riešenie sporov, napríklad [Českú obchodnú inšpekciu](https://coi.gov.cz/informace-o-adr/) v Česku a Slovenskú obchodnú inšpekciu (www.soi.sk) na Slovensku.

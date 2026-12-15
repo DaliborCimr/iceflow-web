@@ -40,8 +40,8 @@ In a match, a team's strength comes mostly from its players' attributes, but als
 energy, tactics and how they suit the players, chemistry, mentality and home ice. The chart
 isolates the attributes: it shows how often a team wins when **every attribute of every player,
 goalies included, is higher by the given number of points** than the opponent's, with default
-tactics and everything else equal. It is one exact measurement on 40,000 matches per gap, not a mix
-of different set-ups - in a real game the other factors move the odds around these values.
+tactics and everything else equal. The chart uses the final scores of 80,000 games between equal teams
+and 40,000 games for each nonzero gap. In a real game the other factors can shift the odds.
 
 <StrengthChart />
 
@@ -63,12 +63,14 @@ about two games in three, ten points better about four in five. More numbers are
     carries over from game to game.
   </Rule>
   <Rule icon="bolt" title="Power play: PP1 and PP2">
-    Two units of five - three forwards, a defenseman and a flex spot. The unit with the most energy
-    goes on. Against two penalties it plays all five; in a 4 on 3 one skater sits out.
+    Two units of five: three forwards, one defenseman and another forward or defenseman. All five
+    play at 5 on 3; one sits out at 4 on 3. The automatic choice is PP1 unless PP2’s
+    available players average more than 15 energy points above PP1’s.
   </Rule>
   <Rule icon="shield" title="Penalty kill: PK1 and PK2">
-    Two units of four - two forwards and two defensemen. A three-man kill is the two defensemen and
-    the unit's first forward.
+    Two units of four: two forwards and two defensemen. In a three-man kill both defensemen
+    and the first forward play. As on the power play, the automatic choice is PK1 unless PK2’s
+    available players average more than 15 energy points above PK1’s.
   </Rule>
   <Rule icon="groups_2" title="4 on 4 and 3 on 3">
     When both sides are short, the line is cut down to two defensemen and two forwards, or two
@@ -181,9 +183,9 @@ sources are listed under the tables, and which player types suit each tactic is 
 <Rules>
   <Rule icon="search" title="Scouting the opponent">
     Once per match, for your next league or Elite Series game. Before scouting, the opponent’s
-    line ratings are question marks. Scouting reveals an estimate of the lines it would dress,
-    including automatic replacements for unavailable players, and a report from up to five recent
-    games. The opponent may still change its lineup before kickoff.
+    line ratings are question marks. Scouting shows averages for the opponent’s saved lineup,
+    including injured players. Possible replacements may appear separately in the scouting report,
+    which also draws on up to five recent games. The opponent can still change its lineup before kickoff.
   </Rule>
   <Rule icon="military_tech" title="Preparation bonus">
     Scouting also gives your team a small bonus for that match, which grows with your professional

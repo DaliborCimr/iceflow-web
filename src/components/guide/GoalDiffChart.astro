@@ -136,7 +136,7 @@ const gapLabel = (g: number) => (g === 0 ? `0 (${l.equal})` : `+${g}`);
       root.querySelectorAll<HTMLElement>('[data-series]').forEach((el) => {
         const on = el.dataset.series === id;
         el.classList.toggle('on', on);
-        if (el.tagName === 'BUTTON') el.setAttribute('aria-pressed', String(on && pinned === id));
+        if (el.tagName === 'BUTTON') el.setAttribute('aria-pressed', String(el.dataset.series === pinned));
       });
     };
     root.querySelectorAll<HTMLElement>('[data-series]').forEach((el) => {
