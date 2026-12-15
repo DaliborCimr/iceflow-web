@@ -22,13 +22,10 @@ portraits do not change. A portrait has no effect on a player's skills or price.
   and [South Africa](https://www.statssa.gov.za/publications/P03014/P030142022.pdf), and birthplace or
   migration data from [Eurostat](https://ec.europa.eu/eurostat/databrowser/product/view/migr_pop3ctb)
   and the [UN](https://www.un.org/development/desa/pd/content/international-migrant-stock).
-- **Sport.** The [IIHF](https://www.iihf.com/member-national-associations/czechia)
-  and the [Football Association of Czechia](https://www.fotbal.cz/facr/vyrocni-zpravy/p420) give
-  context on participation, not appearance. Where detailed sources exist, we used them to compare
-  hockey and football: [USA Hockey](https://assets.contentstack.io/v3/assets/blt9e58afd92a18a0fc/bltbcba94007d0d4f2e/685b1f5d3d95db56bdac0c7f/USA_Hockey_2024.pdf#page=3)
-  and the [Ontario Hockey Federation](https://ohf.on.ca/media/iqknsmvf/ohf-2023-24-annual-report.pdf#page=30)
-  report on their own members; a [study of Brazil's Série A](https://doi.org/10.22456/1982-8918.143025)
-  covers one professional league. Ontario is not all of Canada, and Série A is not all of Brazilian football.
+- **Ice hockey.** The [IIHF](https://www.iihf.com/member-national-associations/czechia) provides context on participation, not player appearance.
+  [USA Hockey](https://assets.contentstack.io/v3/assets/blt9e58afd92a18a0fc/bltbcba94007d0d4f2e/685b1f5d3d95db56bdac0c7f/USA_Hockey_2024.pdf#page=3)
+  and [Ontario Hockey Federation](https://ohf.on.ca/media/iqknsmvf/ohf-2023-24-annual-report.pdf#page=30)
+  report on their own members. Ontario is not representative of all of Canada.
 
 ## Why this cannot exactly match reality
 

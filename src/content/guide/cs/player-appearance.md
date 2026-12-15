@@ -22,13 +22,10 @@ Portréty už vytvořených hráčů se nemění. Portrét nemá vliv na schopno
   a [Jihoafrické republiky](https://www.statssa.gov.za/publications/P03014/P030142022.pdf), a údaje
   o místě narození nebo migraci z [Eurostatu](https://ec.europa.eu/eurostat/databrowser/product/view/migr_pop3ctb)
   a [OSN](https://www.un.org/development/desa/pd/content/international-migrant-stock).
-- **Sport.** [IIHF](https://www.iihf.com/member-national-associations/czechia)
-  a [FAČR](https://www.fotbal.cz/facr/vyrocni-zpravy/p420) dávají kontext o účasti ve sportu,
-  ne o vzhledu hráčů. Tam, kde existují podrobnější zdroje, jsme je využili pro srovnání hokeje a fotbalu:
+- **Hokej.** [IIHF](https://www.iihf.com/member-national-associations/czechia) dává kontext o účasti v hokeji, ne o vzhledu hráčů.
   [USA Hockey](https://assets.contentstack.io/v3/assets/blt9e58afd92a18a0fc/bltbcba94007d0d4f2e/685b1f5d3d95db56bdac0c7f/USA_Hockey_2024.pdf#page=3)
   a [Ontario Hockey Federation](https://ohf.on.ca/media/iqknsmvf/ohf-2023-24-annual-report.pdf#page=30)
-  popisují své členy; [studie brazilské Série A](https://doi.org/10.22456/1982-8918.143025)
-  sleduje jednu profesionální soutěž. Ontario nezastupuje celou Kanadu a Série A celý brazilský fotbal.
+  popisují své členy. Údaje z Ontaria nereprezentují celou Kanadu.
 
 ## Proč to nebude přesná kopie reality
 
