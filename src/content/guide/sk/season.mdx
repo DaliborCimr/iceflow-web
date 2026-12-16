@@ -124,11 +124,24 @@ Miesta, ktoré neobsadia manažéri, zaplnia **botie kluby**.
 | Prehra po predĺžení alebo nájazdoch | 1 |
 | Prehra v základnom čase | 0 |
 
-Pri rovnosti bodov rozhoduje celkový rozdiel skóre. Ak je aj ten rovnaký, rozhoduje minitabuľka
-vzájomných zápasov: najprv body, potom rozdiel skóre a nakoniec strelené góly. Ak rovnosť trvá,
-porovnajú sa výsledky proti ďalším tímom, postupne podľa ich výsledkov v súťaži. Posledným kritériom
-je pôvodné poradie nasadenia. V tabuľke
-tvojej bežnej ligy označuje zlatá čiara za 2. miestom priamy postup do budúcej Elite série, modrá čiara za
+Pri rovnosti bodov v lige aj na farme rozhodujú postupne:
+
+1. viac výhier v základnom čase,
+2. viac výhier bez nájazdov (v základnom čase alebo v predĺžení),
+3. viac všetkých výhier,
+4. body zo vzájomných zápasov,
+5. celkový rozdiel skóre,
+6. viac strelených gólov,
+7. pôvodné poradie nasadenia.
+
+Je to poradie NHL bez jej prvého kritéria, menšieho počtu odohraných zápasov - tu hrajú všetci kolo
+v rovnakom čase. Keď je vzájomných zápasov nepárny počet, nepočíta sa prvý z nich na ľade tímu,
+ktorý ich doma hral viac, takže nikomu nepomôže domáci zápas navyše. Pri zhode troch a viacerých
+tímov rozhodujú body zo vzájomných zápasov na zápas, pretože sa dvojice mohli stretnúť rôzne často;
+keď niektorý z nich proti ostatným ešte nehral, vzájomné zápasy sa preskočia. Elite a Rapid liga
+majú vlastné poradie, opísané pri nich.
+
+V tabuľke tvojej bežnej ligy označuje zlatá čiara za 2. miestom priamy postup do budúcej Elite série, modrá čiara za
 8. miestom posledné postupové miesto do play-off. Zlatá čiara sa ukazuje len vtedy, keď môže umiestnenie v tejto sezóne
 tvojmu klubu vybojovať Elite.
 
@@ -191,6 +204,12 @@ Elite je liga najlepších klubov, ktorá sa hrá súbežne s tvojou ligou.
   <Rule icon="grid_view" title="Skupina: 6 kôl švajčiarskym systémom">
     Zakaždým proti klubu s podobnou bilanciou a nikdy dvakrát proti rovnakému - tak funguje
     [švajčiarsky systém](https://en.wikipedia.org/wiki/Swiss-system_tournament). V súčasnom kalendári sa kolá hrajú 2., 4., 6., 9., 11. a 13. deň.
+  </Rule>
+  <Rule icon="format_list_numbered" title="Rovnosť bodov v skupine">
+    Rozhodujú postupne výhry v základnom čase, všetky výhry, celkový rozdiel skóre, strelené
+    góly, body vonku, góly vonku a nakoniec pôvodné nasadenie - poradie Ligy majstrov (CHL), kde tiež
+    každý klub odohrá v skupine len šesť zápasov. Vzájomné zápasy sa nepočítajú: vo švajčiarskom
+    systéme sa väčšina klubov skupiny vôbec nestretne.
   </Rule>
   <Rule icon="account_tree" title="Play-off">
     Najlepších šestnásť hrá ďalej, každé kolo na jeden zápas a lepšie umiestnený klub doma: osemfinále
@@ -281,13 +300,23 @@ Rapid liga je rýchly turnaj štyroch tímov o hviezdy, ktorý stojí mimo kalen
 <Rules>
   <Rule icon="ondemand_video" title="Vstup">
     Jedna reklama na vstup (s Ads Passom žiadna), najviac desať denne. Do ligy sa dostanú tímy
-    podobnej sily; ak sa štyri nezídu počas niekoľkých minút, doplnia ju boti. <TestOnly />
+    podobnej sily; ak sa štyri nezídu počas niekoľkých minút, doplnia ju boti. Žiadny z nich nesmie
+    byť príliš ďaleko od ktoréhokoľvek prihláseného tímu a striedajú sa slabší a silnejší, než je
+    priemer prihlásených. <TestOnly />
   </Rule>
   <Rule icon="bolt" title="Hrá sa naživo">
     Vyžrebujú sa tri kolá po dvoch zápasoch, každý s každým, bez domáceho prostredia, a hrajú sa
     naživo jedno po druhom - dvakrát rýchlejšie než ligový zápas, s predĺžením aj nájazdmi. Celá liga
-    trvá zhruba štvrť hodiny. Sledovať ju môžeš z karty Ďalší zápas: prítomnosť tu má dvojnásobnú
+    trvá zhruba 18 minút. Sledovať ju môžeš z karty Ďalší zápas: prítomnosť tu má dvojnásobnú
     váhu než v ligovom zápase. Skauting ani príprava tu nie sú.
+  </Rule>
+  <Rule icon="format_list_numbered" title="Body a poradie">
+    Výhra za 3 body, výhra v predĺžení alebo nájazdoch za 2, taká prehra za 1. Pri rovnosti bodov
+    rozhodujú vzájomné zápasy (body, rozdiel skóre, góly), potom celkový rozdiel skóre, strelené góly
+    a nakoniec žreb - podľa vzoru skupiny majstrovstiev sveta, kde sa tiež každý s každým stretne raz
+    na neutrálnom ľade. Keď vzájomné zápasy oddelia len niektorých, zvyšní sa porovnajú znova len
+    medzi sebou. Kým sa tímy s rovnakými bodmi všetky nestretli, radí ich priebežná tabuľka len podľa
+    rozdielu skóre a gólov.
   </Rule>
   <Rule icon="balance" title="Nič zo sezóny sa nepočíta">
     Hrá tvoja zostava a taktika tak, ako bola pri žrebe, ale všetci sú rovnako oddýchnutí, forma a mentalita

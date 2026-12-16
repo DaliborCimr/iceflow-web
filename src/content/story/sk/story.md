@@ -83,7 +83,7 @@ areas:
       - Ligy po 12 tímoch, každý s každým štyrikrát - 44 ligových zápasov
       - Play-off - štvrťfinále na dve víťazstvá, semifinále a finále na jeden zápas
       - Elite liga - 24 tímov, 6 kôl švajčiarskym systémom, najlepších 16 do play-off, v rovnakom kalendári ako liga
-      - Rapid liga - 4 tímy, každý s každým v troch vylosovaných kolách, hraná naživo dvakrát rýchlejšie než ligový zápas, celá zhruba za štvrť hodiny, bez únavy, zranení a vplyvu na ligové štatistiky
+      - Rapid liga - 4 tímy, každý s každým v troch vylosovaných kolách, hraná naživo dvakrát rýchlejšie než ligový zápas, celá zhruba za 18 minút, bez únavy, zranení a vplyvu na ligové štatistiky
       - Dôležitosť zápasu vychádza zo skutočnej situácie v tabuľke a pre každý tím môže byť iná
       - Plán postupného odomykania podľa sezón klubu - 2. Elite a podpis juniorov, 3. herné predpoklady (talent, profesionalita, odolnosť voči zraneniu, disciplína, mentalita) a voliteľné výdavky, 4. ambícia, lojalita a vyjednávanie zmlúv, 5. zohratosť formácií; od 3. sezóny len po aktívnych sezónach s prihlásením aspoň v 14 herných dňoch z 21. Testovacia verzia odomyká rýchlejšie, v 2. a 3. sezóne
   - title: Kalibrácia simulácie

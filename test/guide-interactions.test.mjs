@@ -182,7 +182,7 @@ const guideTerms = {
   cs: {
     saved: /uložené sestavy včetně zraněných/i, separate: /náhrady.+zvlášť/i,
     energy: /(?:víc|větším) než 15 bodů/i, close: /konci bloku 1.+před přestávkou/i,
-    tie: /minitabulka.+ostatním týmům.+nasazení/i, standings: 'body-a-tabulka',
+    tie: /výhry v základní době.+vzájemných zápasů.+venku.+nasazení.+Rapid.+los/i, standings: 'body-a-tabulka',
     funds: /75 %.+dost Flow/i, waiting: /vhodné místo.+dalším připojení/i,
     activity: /GP.+den podpisu.+Flow.+následující herní den/i,
     reward: /deset juniorů.+Základní.+Pokročilý/i, widen: /nezaručí.+stálí boti mimo/i,
@@ -192,7 +192,7 @@ const guideTerms = {
   en: {
     saved: /saved lineup, including injured/i, separate: /replacements.+separately/i,
     energy: /more than 15 energy points/i, close: /end of block 1.+before the break/i,
-    tie: /mini-table.+other clubs.+original seeding/i, standings: 'points-and-the-table',
+    tie: /regulation wins.+head-to-head.+away goals.+original seeding.+Rapid.+lots/i, standings: 'points-and-the-table',
     funds: /75 %.+Flow available/i, waiting: /suitable place.+next time you connect/i,
     activity: /GP.+signing day.+Flow.+next game day/i,
     reward: /ten juniors.+Basic.+Advanced/i, widen: /not guaranteed.+permanent bots outside/i,
@@ -202,7 +202,7 @@ const guideTerms = {
   sk: {
     saved: /uloženej zostavy vrátane zranených/i, separate: /náhrady.+zvlášť/i,
     energy: /(?:viac|väčšom) ako 15 bodov/i, close: /konci bloku 1.+pred prestávkou/i,
-    tie: /minitabuľka.+ostatným tímom.+nasadenie/i, standings: 'body-a-tabuľka',
+    tie: /výhry v základnom čase.+vzájomných zápasov.+vonku.+nasadenie.+Rapid.+žreb/i, standings: 'body-a-tabuľka',
     funds: /75 %.+dosť Flow/i, waiting: /vhodné miesto.+ďalšom pripojení/i,
     activity: /GP.+deň podpisu.+Flow.+nasledujúci herný deň/i,
     reward: /desať juniorov.+Základný.+Pokročilý/i, widen: /nezaručí.+stáli boti mimo/i,
@@ -237,6 +237,7 @@ for (const [locale, word] of Object.entries(guideTerms)) {
     const tie = rule('rules', 'balance');
     assert.match(tie, word.tie);
     assert.ok(tie.includes('../season/#' + word.standings));
+    assert.match(rule('season', 'format_list_numbered'), /CHL/);
     const headings = [...guide('season').matchAll(/^## (.+)$/gm)];
     assert.ok(headings.some(([, h]) => h.trim().toLowerCase().replaceAll(' ', '-') === word.standings));
     assert.match(rule('season', 'tune'), word.widen);

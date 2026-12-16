@@ -124,10 +124,24 @@ Places that managers do not fill are taken by **bot clubs**.
 | Loss in overtime or shootout | 1 |
 | Loss in regulation | 0 |
 
-Teams level on points are split by overall goal difference. If they are still tied, a head-to-head
-mini-table compares their points, goal difference, and goals scored, in that order. If the tie remains,
-their results against the other clubs are compared in order of those clubs’ records. Original seeding
-is the final tiebreaker. In your regular-league table, the gold line below second place marks direct
+Teams level on points in the league and on the farm are separated, in turn, by:
+
+1. more regulation wins,
+2. more wins without shootouts (in regulation or overtime),
+3. more wins of any kind,
+4. points from their games against each other,
+5. overall goal difference,
+6. more goals scored,
+7. original seeding.
+
+This is the NHL's order without its first step, fewer games played - here everybody plays each round
+at the same time. With an odd number of head-to-head games, the first one at the rink of the team that
+hosted more of them does not count, so nobody gains from an extra home game. When more than two teams
+are level, head-to-head points per game decide, because the pairs may have met a different number of
+times; if one of them has not yet played the others, the head-to-head step is skipped. The Elite and
+the Rapid league have their own order, described with them.
+
+In your regular-league table, the gold line below second place marks direct
 qualification for next season’s Elite Series; the blue line below eighth marks the last playoff
 place. The gold line shows only when this season's placing can earn your club the Elite.
 
@@ -193,6 +207,12 @@ Elite is the league of the best clubs, played alongside your own league.
     Each round against a club with a similar record and never the same one twice - the
     [Swiss system](https://en.wikipedia.org/wiki/Swiss-system_tournament). In the current calendar the rounds are played on days 2, 4, 6, 9, 11
     and 13.
+  </Rule>
+  <Rule icon="format_list_numbered" title="Equal points in the group">
+    Compared in turn: regulation wins, all wins, overall goal difference, goals scored, away points,
+    away goals, then original seeding - the order of the Champions Hockey League (CHL), where each club
+    also plays only six group games. Head-to-head games do not count: in a Swiss system most clubs in
+    the group never meet.
   </Rule>
   <Rule icon="account_tree" title="Playoff">
     The top sixteen play on, one game per round, the better-ranked club at home: round of sixteen on
@@ -284,13 +304,23 @@ The Rapid league is a quick four-team tournament for Stars that sits outside the
 <Rules>
   <Rule icon="ondemand_video" title="Entry">
     One ad per entry (none with the Ads Pass), up to ten a day. Teams of similar strength are grouped
-    together; if four do not gather within a few minutes, bots fill the league. <TestOnly />
+    together; if four do not gather within a few minutes, bots fill the league. None of them may be
+    too far from any entered team, and weaker and stronger bots than the entrants' average take
+    turns. <TestOnly />
   </Rule>
   <Rule icon="bolt" title="Played live">
     Three rounds of two games are drawn, everyone against everyone, without home ice, and played live
     one after another - twice as fast as a league game, with overtime and a shootout. The whole league
-    takes about a quarter of an hour. Watch it from the Next match card: being there counts twice as
+    takes about 18 minutes. Watch it from the Next match card: being there counts twice as
     much as in a league game. There is no scouting or preparation.
+  </Rule>
+  <Rule icon="format_list_numbered" title="Points and order">
+    A win is 3 points, an overtime or shootout win 2, such a loss 1. Teams level on points go by their
+    games against each other (points, goal difference, goals), then overall goal difference, goals
+    scored and finally a draw of lots - after a World Championship group, where everybody also meets
+    once on neutral ice. If the head-to-head games separate only some of them, the rest are compared
+    again among themselves. Until all the tied teams have met, the running table orders them by goal
+    difference and goals only.
   </Rule>
   <Rule icon="balance" title="Nothing from the season counts">
     Your lineup and tactics as they stood at the draw play, but everyone is equally rested, form and mentality play no
