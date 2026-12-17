@@ -38,7 +38,7 @@ Zdrojem je stav repozitářů `iceflow-server`, `iceflow_mobile`, `hockey_gm` a
 | Příběh projektu (vznik, oblasti hry, časová osa, obchodní model, stav) | hotovo, EN + CS | `src/content/story` |
 | Průvodce jako dokumentace (postranní obsah, „Na této stránce“, drobečková navigace, předchozí/další, vyhledávání Pagefind, karty pravidel s ikonami jako v aplikaci) | hotovo | `src/layouts/GuideLayout.astro`, `src/components/guide` |
 | Články průvodce: Sezóna a soutěže, Pravidla, Zápas, Hráči, Typy hráčů, Trénink, Junioři, Přestupy a kádr, Klub a finance, Úkoly a Stars, Kalibrace, Zdroje | hotovo, EN + CS | `src/content/guide` |
-| Grafy: zkušenosti (EXP 0-200), výhry podle rozdílu atributů, časová osa sezóny s Elite, tabulka vhodnosti taktik | hotovo | `src/components/guide` |
+| Grafy: zkušenosti (EXP 0-200), výhry podle rozdílu atributů, časová osa sezóny s Elite (tabulka vhodnosti taktik odstraněna 17. 12. 2026) | hotovo | `src/components/guide` |
 | Kalibrace z nového běhu (engine e60b4955, 10 000 zápasů na bod, 80 000 / 40 000) | hotovo | `calibration.mdx` |
 | Pravidla NHL / IIHF s odkazy na konkrétní články IIHF | hotovo (NHL bez čísel článků, viz kap. 4) | `rules.mdx` |
 | Kontrola všech čísel na webu proti kódu serveru | hotovo 10. 11. 2026 | - |
