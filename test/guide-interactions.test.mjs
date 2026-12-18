@@ -180,6 +180,7 @@ test('the reused screenshot dialog is named before each modal open', () => {
 // Every other guide language uses the English articles.
 const guideTerms = {
   cs: {
+    eliteWindow: /Skupina Elite se losuje jen tehdy.+každé kolo.+společný čas.+všech jejích klubů/i,
     saved: /uložené sestavy včetně zraněných/i, separate: /náhrady.+zvlášť/i,
     energy: /(?:víc|větším) než 15 bodů/i, close: /konci bloku 1.+před přestávkou/i,
     tie: /výhry v základní době.+vzájemných zápasů.+venku.+nasazení.+Rapid.+los/i, standings: 'body-a-tabulka',
@@ -190,6 +191,7 @@ const guideTerms = {
     gsaa: /v play-off ani v Elite.+nevyžaduje minimální počet zápasů/i,
   },
   en: {
+    eliteWindow: /An Elite group is drawn only when every round has a common time within all its clubs' local windows/i,
     saved: /saved lineup, including injured/i, separate: /replacements.+separately/i,
     energy: /more than 15 energy points/i, close: /end of block 1.+before the break/i,
     tie: /regulation wins.+head-to-head.+away goals.+original seeding.+Rapid.+lots/i, standings: 'points-and-the-table',
@@ -200,6 +202,7 @@ const guideTerms = {
     gsaa: /playoffs and Elite.+no minimum number of games/i,
   },
   sk: {
+    eliteWindow: /Skupina Elite sa žrebuje len vtedy.+každé kolo.+spoločný čas.+všetkých jej klubov/i,
     saved: /uloženej zostavy vrátane zranených/i, separate: /náhrady.+zvlášť/i,
     energy: /(?:viac|väčšom) ako 15 bodov/i, close: /konci bloku 1.+pred prestávkou/i,
     tie: /výhry v základnom čase.+vzájomných zápasov.+vonku.+nasadenie.+Rapid.+žreb/i, standings: 'body-a-tabuľka',
@@ -241,6 +244,13 @@ for (const [locale, word] of Object.entries(guideTerms)) {
     const headings = [...guide('season').matchAll(/^## (.+)$/gm)];
     assert.ok(headings.some(([, h]) => h.trim().toLowerCase().replaceAll(' ', '-') === word.standings));
     assert.match(rule('season', 'tune'), word.widen);
+  });
+  test(locale + ': the seasonal guide documents the local start window and Elite overlap', () => {
+    const season = guide('season');
+    const timeZoneRules = flat(season.slice(season.indexOf('| **'), season.indexOf('\n## ', season.indexOf('| **'))));
+    assert.match(timeZoneRules, /07:00.+21:59/);
+    assert.doesNotMatch(timeZoneRules, /(?<!\d)0?7:00\s*[–-]\s*21:00/);
+    assert.match(timeZoneRules, word.eliteWindow);
   });
   test(locale + ': rookie leagues waive the six-game rule; playoff GSAA has no games threshold', () => {
     assert.match(rule('season', 'workspace_premium'), word.rookie);
