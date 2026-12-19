@@ -73,8 +73,7 @@ postupu, mien či predmetov ani za nepriame škody. Nič v týchto podmienkach n
 ako spotrebiteľ podľa práva svojej krajiny alebo Európskej únie.
 
 ## 10. Zmeny podmienok
-Podmienky môžeme meniť, napríklad keď pribudnú nové funkcie. O podstatných zmenách dáme vedieť v hre
-vopred; keď budeš po ich účinnosti hrať ďalej, prijímaš ich.
+O podstatných zmenách ťa budeme informovať. Ak si zmena vyžaduje nové potvrdenie alebo iný postup, oznámime ti ho pred nadobudnutím jej účinnosti.
 
 ## 11. Rozhodné právo a spory
 Podmienky sa riadia českým právom; spotrebiteľ tým neprichádza o ochranu podľa práva krajiny, kde žije.

@@ -74,9 +74,7 @@ progress, currencies or items, or for indirect damage. Nothing in these terms li
 you have as a consumer under the law of your country or the European Union.
 
 ## 10. Changes to these terms
-We may change these terms, for example when new features arrive. We will tell you about
-significant changes in the game in advance; if you keep playing after they take effect, you accept
-them.
+We will let you know about material changes. If a change requires renewed acceptance or another step, we will explain it before the change takes effect.
 
 ## 11. Law and disputes
 These terms are governed by Czech law, without depriving consumers of the protection of the law of
