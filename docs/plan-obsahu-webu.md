@@ -24,7 +24,7 @@ Zdrojem je stav repozitářů `iceflow-server`, `iceflow_mobile`, `hockey_gm` a
    před zveřejněním ověřují (jen odpovídající; 403 = blokování robotů, ponechat).
 4. **Kalibrace jako výsledky, ne recept.** Cíle, naměřené hodnoty, velikost vzorku, verze enginu a
    datum, ne parametry enginu.
-5. **Značka:** viditelně vždy „Ice Flow“ (dvě slova), plný název „Ice Flow: Hockey Manager“ tam, kde
+5. **Značka:** krátká značka „Ice Flow“ (dvě slova), plný název „IceFlow: Run a Hockey Club“ tam, kde
    se člověk s hrou setká poprvé (úvodní stránka, první zmínka na stránce Příběh). Konstanty jsou
    v `src/brand.ts`.
 6. **Bez populistických formulací** („férová už od návrhu“ apod.) - věcný, objektivní tón.
@@ -119,7 +119,7 @@ uvedené v článku Pravidla.
 
 ## 6. Značka a nasazení
 
-- [ ] **Logo** s dominantním ICE FLOW a malým podtitulem HOCKEY MANAGER (grafika autora).
+- [ ] **Logo** s dominantním ICE FLOW a malým podtitulem RUN A HOCKEY CLUB (grafika autora).
 - [ ] **Řádek © v patičce** - rozhodnout držitele (jméno autora, nebo vývojářská značka, např.
       CimulApps); dnes „© 2026 Ice Flow“.
 - [ ] **Ochranná známka** ICE FLOW - až u veřejné bety; předtím dokončit rešerši dvou evropských

@@ -2,4 +2,4 @@
 // descriptive subtitle is used where someone meets the game for the first time (home page,
 // page title of the home page, first mention on the story page, store-facing texts).
 export const brand = 'Ice Flow';
-export const fullName = 'Ice Flow: Hockey Manager';
+export const fullName = 'IceFlow: Run a Hockey Club';

@@ -2,7 +2,7 @@
 title: The story of Ice Flow
 description: How Ice Flow, an online ice hockey manager for mobile, was designed and built by one developer working with AI between April and December 2026.
 lead: >-
-  Ice Flow: Hockey Manager is an online ice hockey management game for mobile, developed by a single person.
+  IceFlow: Run a Hockey Club is an online ice hockey management game for mobile, developed by a single person.
   Except for part of the graphics, which was finished in Photoshop, roughly 99 % of the work - game
   design, server, mobile app, tooling and texts - was produced in conversation with AI, largely
   during walks with a baby stroller. The project is meant as a practical test of how far one
@@ -202,7 +202,7 @@ milestones:
     phaseLabel: Plan
     title: Release
     text: >-
-      Release of Ice Flow: Hockey Manager.
+      Release of IceFlow: Run a Hockey Club.
   - date: After launch
     phase: launch
     phaseLabel: Plans

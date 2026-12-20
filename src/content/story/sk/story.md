@@ -2,7 +2,7 @@
 title: Príbeh Ice Flow
 description: Ako jeden vývojár v spolupráci s AI navrhol a postavil online hokejového manažéra pre mobil medzi aprílom a decembrom 2026.
 lead: >-
-  Ice Flow: Hockey Manager je online manažérska hra o ľadovom hokeji pre mobilné telefóny, ktorú vyvíja jeden
+  IceFlow: Run a Hockey Club je online manažérska hra o ľadovom hokeji pre mobilné telefóny, ktorú vyvíja jeden
   človek. Okrem časti grafiky, ktorá bola dokončená vo Photoshope, vzniklo zhruba 99 % práce -
   herný dizajn, server, mobilná aplikácia, nástroje aj texty - v komunikácii s umelou inteligenciou,
   z veľkej časti počas prechádzok s kočíkom. Projekt je praktickou skúškou toho, kam až môže jeden
@@ -199,7 +199,7 @@ milestones:
     phaseLabel: Plán
     title: Vydanie
     text: >-
-      Vydanie Ice Flow: Hockey Manager.
+      Vydanie IceFlow: Run a Hockey Club.
   - date: Po spustení
     phase: launch
     phaseLabel: Plány

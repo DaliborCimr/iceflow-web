@@ -9,7 +9,7 @@ updated: 2026-11-12
 Effective from: <mark class="todo">DATE</mark>
 
 ## 1. Who runs the game
-Ice Flow: Hockey Manager ("the game") is run by <mark class="todo">NAME OR COMPANY, ADDRESS, COMPANY ID</mark>
+IceFlow: Run a Hockey Club ("the game") is run by <mark class="todo">NAME OR COMPANY, ADDRESS, COMPANY ID</mark>
 ("we"). Contact: <mark class="todo">E-MAIL</mark>.
 
 Before creating an account, you explicitly accept the game terms and public-name rules. The [privacy policy](../privacy/) describes how personal data is handled.

@@ -9,7 +9,7 @@ updated: 2026-11-12
 Účinné od: <mark class="todo">DATUM</mark>
 
 ## 1. Kdo hru provozuje
-Hru Ice Flow: Hockey Manager („hra“) provozuje <mark class="todo">JMÉNO NEBO FIRMA, ADRESA, IČO</mark>
+Hru IceFlow: Run a Hockey Club („hra“) provozuje <mark class="todo">JMÉNO NEBO FIRMA, ADRESA, IČO</mark>
 („my“). Kontakt: <mark class="todo">E-MAIL</mark>.
 
 Před vytvořením účtu výslovně potvrdíš podmínky hry a pravidla veřejných jmen. Jak zacházíme s osobními údaji, popisují [zásady ochrany osobních údajů](../privacy/).
