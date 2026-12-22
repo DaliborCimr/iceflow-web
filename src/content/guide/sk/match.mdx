@@ -381,9 +381,11 @@ presne v čase, ktorý potom uvidíš v priebehu zápasu.
 
 <Rules>
   <Rule icon="slow_motion_video" title="8, alebo 4 sekundy">
-    Celý záber potrebuje 8 sekúnd od predchádzajúceho gólu alebo záberu. Keď je predchádzajúca akcia
-    bližšie, ukáže sa len koniec záberu - posledné 4 sekundy, tiež normálnou rýchlosťou. Rapid ukazuje
-    vždy len 4 sekundy. Na gól, na ktorý nezostanú ani 4 sekundy, upozorní rovno skóre so sirénou.
+    Celý záber sa zmestí, keď od predchádzajúceho gólu alebo záberu uplynulo aspoň 10 sekúnd -
+    8 sekúnd záberu a 2 sekundy pokoja po predchádzajúcej akcii. Prvý záber tretiny sa môže začať
+    hneď od buly. Keď je predchádzajúca akcia bližšie, ukáže sa len koniec záberu - posledné
+    4 sekundy, tiež normálnou rýchlosťou. Rapid ukazuje vždy len 4 sekundy. Gól, na ktorý záber
+    nezostane, ohlási rovno skóre so sirénou.
   </Rule>
   <Rule icon="video_library" title="Ktoré akcie dostanú záber">
     Góly majú prednosť, voľné miesta vyplnia šance - zákrok alebo strela mimo. V pokojnej pasáži
@@ -402,6 +404,11 @@ zmenu hra najprv prepočíta a až potom začne platiť.
     Zhruba sekundu po uložení - asi 10 sekúnd hry, v Rapide 20. Keď by sa do konca tretiny už
     nezmestila alebo ju uložíš cez prestávku, platí od začiatku ďalšej časti. Viac zmien za sebou
     platí v poradí, v akom prišli.
+  </Rule>
+  <Rule icon="pause_circle" title="2 sekundy medzi zábermi">
+    Po každom zábere aj góle bez záberu zostanú aspoň 2 sekundy, kým sa začne ďalší záber. Je to
+    chvíľa na reakciu na akciu, ktorú si práve videl - napríklad vrátiť odvolaného brankára skôr,
+    než pobeží ďalší záber.
   </Rule>
   <Rule icon="timelapse" title="Zmena počas záberu">
     Zhruba v prvej polovici osemsekundového záberu môže zmena ešte ovplyvniť, ako sa akcia skončí -

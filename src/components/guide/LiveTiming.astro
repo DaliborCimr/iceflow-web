@@ -9,6 +9,7 @@
 //   (iceflow-mobile live_scene.dart clockSecond); a change that would land inside a sealed scene,
 //   and any goalie pull during a scene, waits for the shot (LiveScenes.afterProtected,
 //   LiveMatchPacingDispatcher.requestGoalieSwitch). A change is computed first: at least 1 s.
+//   The next scene starts at least LiveScenes.GAP_MS (2 s) after a shot.
 import { defaultLocale, type Locale } from '../../i18n/ui';
 
 interface Props {
@@ -45,11 +46,13 @@ const labels = {
     sealed: 'ending settled',
     soon: 'takes effect once computed, about 1 s later',
     wait: 'waits for the shot',
+    gap: 'pause before the next highlight',
     steps: [
       'The highlight starts 8 s before the shot. The header clock jumps to the start of the play (from 11:10 to 12:22), then runs with the clip second by second. The game itself goes on ten times faster (dashed).',
       'About 3.5 s before the shot, how the play ends is settled. A 4 s highlight is settled from its first frame.',
-      'For a goal, the horn and vibration come as the puck crosses the line, while the clip is still playing.',
+      'For a goal, the horn and vibration come as the puck crosses the line and the scorer appears under the blinking GOAL, while the clip is still playing.',
       'The shot: the clock shows its time, 12:30, the score and stats update and the game runs on ten times faster.',
+      'The next highlight can start 2 s after the shot at the earliest - a moment to react to the play you just saw, e.g. to put a pulled goalie back before the next one runs.',
     ],
   },
   cs: {
@@ -80,11 +83,13 @@ const labels = {
     sealed: 'konec akce rozhodnutý',
     soon: 'platí po propočtu, asi za 1 s',
     wait: 'počká na střelu',
+    gap: 'klid před dalším záběrem',
     steps: [
       'Záběr začne 8 s před střelou. Hodiny v záhlaví poskočí na začátek akce (z 11:10 na 12:22) a pak jdou se záběrem sekundu po sekundě. Zápas mezitím běží desetkrát rychleji (čárkovaně).',
       'Zhruba 3,5 s před střelou je rozhodnuté, jak akce skončí. Záběr 4 s je rozhodnutý od prvního snímku.',
-      'U gólu zazní siréna a vibrace, když puk přejde čáru, ještě během záběru.',
+      'U gólu zazní siréna a vibrace, když puk přejde čáru, a pod blikajícím nápisem GOAL se ukáže střelec - ještě během záběru.',
       'Střela: hodiny ukážou její čas 12:30, změní se skóre a statistiky a zápas jede dál desetkrát rychleji.',
+      'Další záběr může začít nejdřív 2 s po střele. Je to chvíle na reakci na akci, kterou jsi právě viděl - třeba vrátit odvolaného brankáře dřív, než poběží další záběr.',
     ],
   },
   sk: {
@@ -115,11 +120,13 @@ const labels = {
     sealed: 'koniec akcie rozhodnutý',
     soon: 'platí po prepočte, asi o 1 s',
     wait: 'počká na strelu',
+    gap: 'pokoj pred ďalším záberom',
     steps: [
       'Záber sa začne 8 s pred strelou. Hodiny v záhlaví poskočia na začiatok akcie (z 11:10 na 12:22) a potom idú so záberom sekundu po sekunde. Zápas medzitým beží desaťkrát rýchlejšie (čiarkovane).',
       'Zhruba 3,5 s pred strelou je rozhodnuté, ako sa akcia skončí. Záber 4 s je rozhodnutý od prvej snímky.',
-      'Pri góle zaznie siréna a vibrácia, keď puk prejde čiaru, ešte počas záberu.',
+      'Pri góle zaznie siréna a vibrácia, keď puk prejde čiaru, a pod blikajúcim nápisom GOAL sa ukáže strelec - ešte počas záberu.',
       'Strela: hodiny ukážu jej čas 12:30, zmení sa skóre a štatistiky a zápas ide ďalej desaťkrát rýchlejšie.',
+      'Ďalší záber sa môže začať najskôr 2 s po strele. Je to chvíľa na reakciu na akciu, ktorú si práve videl - napríklad vrátiť odvolaného brankára skôr, než pobeží ďalší záber.',
     ],
   },
 };
@@ -198,6 +205,8 @@ const y = (g: number) => top + ((G1 - g) * (bottom - top)) / (G1 - G0);
 const clipMs = 8;
 const sealAt = -3.5;
 const hornAt = -2;
+// The next scene starts no sooner than this after the shot (LiveScenes.GAP_MS).
+const gapAfter = 2;
 // A change saved here or later lands inside the sealed ending (sealAt minus the 1 s computation).
 const lateChange = sealAt - 1;
 const clock = (g: number) => `${Math.floor(g / 60)}:${String(g % 60).padStart(2, '0')}`;
@@ -212,13 +221,13 @@ const clockPath = [
 const rowsTop = bottom + 30;
 const rowH = 32;
 const rows = [
-  { label: l.clip8, bars: [[-clipMs, sealAt, 'open'], [sealAt, 0, 'sealed']] },
-  { label: l.clip4, bars: [[-4, 0, 'sealed']] },
+  { label: l.clip8, bars: [[-clipMs, sealAt, 'open'], [sealAt, 0, 'sealed'], [0, gapAfter, 'gap']] },
+  { label: l.clip4, bars: [[-4, 0, 'sealed'], [0, gapAfter, 'gap']] },
   { label: l.change, bars: [[T0, lateChange, 'soon'], [lateChange, 0, 'wait'], [0, T1, 'soon']] },
   { label: l.goalie, bars: [[T0, -clipMs, 'soon'], [-clipMs, 0, 'wait'], [0, T1, 'soon']] },
 ] as { label: string; bars: [number, number, string][] }[];
 const H = rowsTop + rows.length * rowH + 4;
-const markers = [-clipMs, sealAt, hornAt, 0];
+const markers = [-clipMs, sealAt, hornAt, 0, gapAfter];
 const ticks: [number, string][] = [[-8, '−8 s'], [-4, '−4 s'], [0, 'T'], [2, '+2 s']];
 ---
 
@@ -268,6 +277,8 @@ const ticks: [number, string][] = [[-8, '−8 s'], [-4, '−4 s'], [0, 'T'], [2,
       <line class="guide" x1={x(sealAt)} x2={x(sealAt)} y1={top - 6} y2={bottom} />
       <line class="guide" x1={x(sealAt)} x2={x(sealAt)} y1={bottom + 20} y2={rowsTop + rowH} />
       <line class="guide" x1={x(hornAt)} x2={x(hornAt)} y1={top - 6} y2={bottom} />
+      <line class="guide" x1={x(gapAfter)} x2={x(gapAfter)} y1={top - 6} y2={bottom} />
+      <line class="guide" x1={x(gapAfter)} x2={x(gapAfter)} y1={bottom + 20} y2={rowsTop + 2 * rowH} />
       <line class="shot" x1={x(0)} x2={x(0)} y1={top - 6} y2={bottom} />
       <line class="shot" x1={x(0)} x2={x(0)} y1={bottom + 20} y2={H - 4} />
       <path class="game" d={gamePath} />
@@ -298,6 +309,7 @@ const ticks: [number, string][] = [[-8, '−8 s'], [-4, '−4 s'], [0, 'T'], [2,
       <span><i class="sw sealed"></i>{l.sealed}</span>
       <span><i class="sw soon"></i>{l.soon}</span>
       <span><i class="sw wait"></i>{l.wait}</span>
+      <span><i class="sw gap"></i>{l.gap}</span>
     </div>
     <ol class="steps">
       {l.steps.map((step) => <li>{step}</li>)}
@@ -313,6 +325,7 @@ const ticks: [number, string][] = [[-8, '−8 s'], [-4, '−4 s'], [0, 'T'], [2,
     --sealed: var(--gold);
     --soon: #3ccf91;
     --wait: #ff7a8a;
+    --gap: color-mix(in srgb, var(--muted) 45%, transparent);
     margin: 1.2em 0 1.6em;
     background: var(--surface);
     border: 1px solid var(--border);
@@ -382,6 +395,10 @@ const ticks: [number, string][] = [[-8, '−8 s'], [-4, '−4 s'], [0, 'T'], [2,
 
   .sw.wait {
     background: var(--wait);
+  }
+
+  .sw.gap {
+    background: var(--gap);
   }
 
   .gantt {
@@ -591,6 +608,10 @@ const ticks: [number, string][] = [[-8, '−8 s'], [-4, '−4 s'], [0, 'T'], [2,
 
   svg .seg.wait {
     fill: var(--wait);
+  }
+
+  svg .seg.gap {
+    fill: var(--gap);
   }
 
   .steps {

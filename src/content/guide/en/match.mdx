@@ -393,10 +393,11 @@ it, and the shot lands at exactly the time you then see in the match feed.
 
 <Rules>
   <Rule icon="slow_motion_video" title="8 or 4 seconds">
-    A full highlight needs 8 seconds since the previous goal or highlight. When the previous play is
-    closer, only the end of the clip is shown - its last 4 seconds, also at normal speed. Rapid always
-    shows just 4 seconds. A goal with not even 4 seconds to spare is announced straight away by the
-    score and the horn.
+    A full highlight fits when at least 10 seconds have passed since the previous goal or highlight -
+    8 seconds of highlight and 2 seconds of pause after the previous play. The first highlight of a
+    period can start right from the faceoff. When the previous play is closer, only the end of the
+    clip is shown - its last 4 seconds, also at normal speed. Rapid always shows just 4 seconds. A goal
+    with no room for a highlight is announced straight away by the score and the horn.
   </Rule>
   <Rule icon="video_library" title="Which plays get a highlight">
     Goals come first; chances - a save or a missed shot - fill the free gaps. In a quiet stretch
@@ -415,6 +416,11 @@ you save is computed first and only then takes effect.
     About a second after you save it - roughly 10 seconds of play, 20 in Rapid. If it would no longer
     fit before the end of the period, or you save it during a break, it applies from the start of the
     next part. Several changes in a row apply in the order they came in.
+  </Rule>
+  <Rule icon="pause_circle" title="2 seconds between highlights">
+    After every highlight, and every goal without one, at least 2 seconds pass before the next
+    highlight starts. That is your moment to react to the play you just saw - for example, to put a
+    pulled goalie back before the next highlight runs.
   </Rule>
   <Rule icon="timelapse" title="A change during a highlight">
     In roughly the first half of an 8-second highlight a change can still affect how the play ends -

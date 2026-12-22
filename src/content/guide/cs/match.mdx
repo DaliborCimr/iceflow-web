@@ -380,9 +380,10 @@ v čase, který pak uvidíš v průběhu zápasu.
 
 <Rules>
   <Rule icon="slow_motion_video" title="8, nebo 4 sekundy">
-    Celý záběr potřebuje 8 sekund od předchozího gólu nebo záběru. Když je předchozí akce blíž,
-    ukáže se jen konec záběru - poslední 4 sekundy, také normální rychlostí. Rapid ukazuje vždy jen
-    4 sekundy. Na gól, na který nezbudou ani 4 sekundy, upozorní rovnou skóre se sirénou.
+    Celý záběr se vejde, když od předchozího gólu nebo záběru uplynulo aspoň 10 sekund - 8 sekund
+    záběru a 2 sekundy klidu po předchozí akci. První záběr třetiny může začít hned od buly. Když je
+    předchozí akce blíž, ukáže se jen konec záběru - poslední 4 sekundy, také normální rychlostí.
+    Rapid ukazuje vždy jen 4 sekundy. Gól, na který záběr nezbude, ohlásí rovnou skóre se sirénou.
   </Rule>
   <Rule icon="video_library" title="Které akce dostanou záběr">
     Góly mají přednost, volná místa vyplní šance - zákrok nebo střela mimo. V klidné pasáži zhruba
@@ -401,6 +402,11 @@ změnu hra nejdřív propočítá a teprve potom začne platit.
     Zhruba sekundu po uložení - asi 10 sekund hry, v Rapidu 20. Když by se do konce třetiny už
     nevešla nebo ji uložíš o přestávce, platí od začátku další části. Víc změn za sebou platí
     v pořadí, v jakém přišly.
+  </Rule>
+  <Rule icon="pause_circle" title="2 sekundy mezi záběry">
+    Po každém záběru i gólu bez záběru zůstanou aspoň 2 sekundy, než začne další záběr. Je to chvíle
+    na reakci na akci, kterou jsi právě viděl - třeba vrátit odvolaného brankáře dřív, než poběží
+    další záběr.
   </Rule>
   <Rule icon="timelapse" title="Změna během záběru">
     Zhruba v první polovině osmisekundového záběru může změna ještě ovlivnit, jak akce skončí -
