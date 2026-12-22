@@ -296,14 +296,16 @@ high attribute.
   <Rule icon="groups" title="What you can change">
     Lineup, tactics, risk, ice-time preset and goalie. A saved change plays from the moment it
     takes effect until the end. It works with the players dressed for the game and holds for this
-    match only - your lineup for later games stays as it was.
+    match only - your lineup for later games stays as it was. When exactly it takes effect, see
+    [When you can react](#when-you-can-react).
   </Rule>
   <Rule icon="person_pin_circle" title="Being there">
     Watching your team's live match helps it by itself, with no change at all: joining during a
     period gives the team a small edge from that moment. Being there before it starts earns the
     whole of it - the warm-up earns the first period, the first intermission the second, the second
     intermission the third and the break before overtime the overtime. What a period has earned
-    stays even if you leave.
+    stays even if you leave. Arriving during a highlight whose ending is already settled counts from
+    that shot.
   </Rule>
   <Rule icon="sports_hockey" title="Pulling the goalie">
     In the last five minutes of the third, when one to three goals behind, you can pull the goalie for
@@ -353,3 +355,81 @@ cycle, pressure, dump and chase, and wrap-around.
 
 A play is always picked for the real manpower, goalies and number of assists; the kind of attack is
 drawn among the plays that fit.
+
+### Real time and game time
+
+A live match runs ten times faster than real hockey: one real second is ten seconds of play, a period
+takes two minutes and the whole of regulation with its intermissions seven. The Rapid league plays
+at twice that speed. In a break the game clock stops while real time goes on - which is why a break
+belongs to the part that starts after it.
+
+<LiveTiming view="game" />
+
+<Rules>
+  <Rule icon="timer" title="League and Elite games">
+    A one-minute warm-up, periods of 2:00 and intermissions of 30 seconds. If it is tied, overtime
+    follows a 10-second break - 5 minutes of play in 30 seconds - and then a shootout with an attempt
+    every 2 seconds.
+  </Rule>
+  <Rule icon="speed" title="Rapid">
+    A second is 20 seconds of play: a period takes a minute, an intermission 15 seconds, overtime 15
+    seconds after a 10-second break, and shootout attempts come a second apart. Regulation takes three
+    and a half minutes.
+  </Rule>
+  <Rule icon="all_inclusive" title="Playoff overtime">
+    Instead of the five-minute overtime and the shootout, another 20-minute period - 2:00 - starts
+    after a 30-second intermission. It is played until a goal, at most three times.
+  </Rule>
+</Rules>
+
+### How highlights are timed
+
+A goal or a selected chance is shown as a highlight that ends exactly at the moment of the shot. The
+highlight runs at the normal speed of hockey - it shows the last 8 seconds of the play while the game
+goes on ten times faster. So the header clock jumps ahead as the highlight starts and then runs with
+it, and the shot lands at exactly the time you then see in the match feed.
+
+<LiveTiming view="clip" />
+
+<Rules>
+  <Rule icon="slow_motion_video" title="8 or 4 seconds">
+    A full highlight needs 8 seconds since the previous goal or highlight. When the previous play is
+    closer, only the end of the clip is shown - its last 4 seconds, also at normal speed. Rapid always
+    shows just 4 seconds. A goal with not even 4 seconds to spare is announced straight away by the
+    score and the horn.
+  </Rule>
+  <Rule icon="video_library" title="Which plays get a highlight">
+    Goals come first; chances - a save or a missed shot - fill the free gaps. In a quiet stretch
+    roughly one every 7 minutes of play, preferably on a power play or penalty kill; after a goal
+    sometimes one more. In overtime any shot can get a highlight. The shootout has no highlights.
+  </Rule>
+</Rules>
+
+### When you can react
+
+In a live match the Team tab opens at the opening faceoff and closes at the final horn. Every change
+you save is computed first and only then takes effect.
+
+<Rules>
+  <Rule icon="update" title="When a change takes effect">
+    About a second after you save it - roughly 10 seconds of play, 20 in Rapid. If it would no longer
+    fit before the end of the period, or you save it during a break, it applies from the start of the
+    next part. Several changes in a row apply in the order they came in.
+  </Rule>
+  <Rule icon="timelapse" title="A change during a highlight">
+    In roughly the first half of an 8-second highlight a change can still affect how the play ends -
+    the highlight then plays out with the new ending. Once the ending is settled, the change applies
+    only from the shot on, so what you are watching no longer changes. A 4-second highlight, and so
+    every one in Rapid, is settled from its first frame.
+  </Rule>
+  <Rule icon="front_hand" title="The goalie during a highlight">
+    Pulling or returning the goalie during a highlight waits for it to end. After the shot the score
+    is checked again: if the goal levelled the game or put you more than three goals behind, the
+    goalie stays in net. The last five minutes of the third are 30 seconds of real time, 15 in Rapid.
+  </Rule>
+  <Rule icon="hourglass_top" title="At the end of the game">
+    In the last seconds of the third period and in overtime, saving a change waits until the game has
+    shown the play in progress - so the answer cannot give away whether the game goes on. If the game
+    ends before the change would take effect, nothing happens. Nothing changes in a shootout.
+  </Rule>
+</Rules>

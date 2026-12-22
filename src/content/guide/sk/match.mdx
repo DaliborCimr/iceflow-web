@@ -286,13 +286,15 @@ atribút.
   <Rule icon="groups" title="Čo môžeš meniť">
     Zostavu, taktiku, riziko, predvoľbu ice timu aj brankára. Uložená zmena platí od chvíle,
     keď začne pôsobiť, až do konca. Pracuje s hráčmi oblečenými na zápas a platí len pre tento
-    zápas - zostava pre ďalšie zápasy zostane, ako bola.
+    zápas - zostava pre ďalšie zápasy zostane, ako bola. Kedy presne začne platiť, opisuje
+    [Kedy môžeš zareagovať](#kedy-môžeš-zareagovať).
   </Rule>
   <Rule icon="person_pin_circle" title="Tvoja prítomnosť">
     Sledovanie živého zápasu pomáha tímu samo osebe, aj bez jedinej zmeny: príchod počas tretiny dá
     tímu malú výhodu od tej chvíle. Kto je pri zápase už pred začiatkom časti, zaistí ju celú -
     rozcvička prvú tretinu, prvá prestávka druhú, druhá prestávka tretiu a prestávka pred
-    predĺžením predĺženie. Čo si časť vyslúžila, zostane aj po odchode.
+    predĺžením predĺženie. Čo si časť vyslúžila, zostane aj po odchode. Príchod počas záberu,
+    ktorého koniec je už rozhodnutý, sa počíta až od tej strely.
   </Rule>
   <Rule icon="sports_hockey" title="Odvolanie brankára">
     V posledných piatich minútach tretej tretiny môžeš pri strate jedného až troch gólov odvolať brankára a hrať s hráčom
@@ -342,3 +344,79 @@ v pásme, tlak, nahodenie a dobehnutie a obídenie bránky.
 
 Akcia sa vždy vyberá podľa skutočného početného stavu, brankárov a počtu asistencií; druh útoku sa
 žrebuje medzi akciami, ktoré zodpovedajú.
+
+### Skutočný čas a čas hry
+
+Živý zápas beží desaťkrát rýchlejšie než skutočný hokej: sekunda skutočného času je desať sekúnd
+hry, tretina trvá dve minúty a celý základný hrací čas aj s prestávkami sedem minút. Rapid liga hrá
+dvakrát rýchlejšie. Cez prestávku herné hodiny stoja, ale skutočný čas beží ďalej - preto prestávka
+patrí k časti, ktorá sa po nej začne.
+
+<LiveTiming view="game" />
+
+<Rules>
+  <Rule icon="timer" title="Zápas ligy a Elite">
+    Minútová rozcvička, tretiny po 2:00 a prestávky po 30 sekúnd. Pri nerozhodnom stave príde po
+    10-sekundovej pauze predĺženie - 5 minút hry za 30 sekúnd - a nájazdy s pokusom každé 2 sekundy.
+  </Rule>
+  <Rule icon="speed" title="Rapid">
+    Sekunda je 20 sekúnd hry: tretina trvá minútu, prestávka 15 sekúnd, predĺženie 15 sekúnd po
+    10-sekundovej pauze a pokusy v nájazdoch idú po sekunde. Základný hrací čas zaberie tri a pol
+    minúty.
+  </Rule>
+  <Rule icon="all_inclusive" title="Predĺženie v play-off">
+    Namiesto päťminútového predĺženia a nájazdov sa po 30-sekundovej prestávke začne ďalšia
+    20-minútová tretina, teda 2:00. Hrá sa, kým nepadne gól, najviac trikrát.
+  </Rule>
+</Rules>
+
+### Ako sa časujú zábery
+
+Gól alebo vybraná šanca sa ukáže ako záber, ktorý sa skončí presne v okamihu strely. Záber beží
+normálnou rýchlosťou hokeja - ukazuje posledných 8 sekúnd akcie, kým zápas ide desaťkrát rýchlejšie.
+Hodiny v záhlaví preto na začiatku záberu poskočia dopredu a ďalej idú so záberom, aby strela padla
+presne v čase, ktorý potom uvidíš v priebehu zápasu.
+
+<LiveTiming view="clip" />
+
+<Rules>
+  <Rule icon="slow_motion_video" title="8, alebo 4 sekundy">
+    Celý záber potrebuje 8 sekúnd od predchádzajúceho gólu alebo záberu. Keď je predchádzajúca akcia
+    bližšie, ukáže sa len koniec záberu - posledné 4 sekundy, tiež normálnou rýchlosťou. Rapid ukazuje
+    vždy len 4 sekundy. Na gól, na ktorý nezostanú ani 4 sekundy, upozorní rovno skóre so sirénou.
+  </Rule>
+  <Rule icon="video_library" title="Ktoré akcie dostanú záber">
+    Góly majú prednosť, voľné miesta vyplnia šance - zákrok alebo strela mimo. V pokojnej pasáži
+    zhruba jedna za 7 minút hry, prednostne v presilovke či oslabení; po góle niekedy ešte jedna.
+    V predĺžení môže dostať záber každá strela. Nájazdy zábery nemajú.
+  </Rule>
+</Rules>
+
+### Kedy môžeš zareagovať
+
+V živom zápase sa záložka Tím otvorí úvodným buly a zatvorí sa záverečnou sirénou. Každú uloženú
+zmenu hra najprv prepočíta a až potom začne platiť.
+
+<Rules>
+  <Rule icon="update" title="Kedy zmena začne platiť">
+    Zhruba sekundu po uložení - asi 10 sekúnd hry, v Rapide 20. Keď by sa do konca tretiny už
+    nezmestila alebo ju uložíš cez prestávku, platí od začiatku ďalšej časti. Viac zmien za sebou
+    platí v poradí, v akom prišli.
+  </Rule>
+  <Rule icon="timelapse" title="Zmena počas záberu">
+    Zhruba v prvej polovici osemsekundového záberu môže zmena ešte ovplyvniť, ako sa akcia skončí -
+    záber potom dobehne s novým koncom. Len čo je koniec rozhodnutý, platí zmena až od strely ďalej,
+    takže to, čo práve vidíš, už nezmení. Štvorsekundový záber, a teda každý v Rapide, je rozhodnutý
+    od prvej snímky.
+  </Rule>
+  <Rule icon="front_hand" title="Brankár počas záberu">
+    Odvolanie aj návrat brankára, ktoré uložíš počas záberu, počká na jeho koniec. Po strele sa znova
+    overí skóre: keď gól stratu vyrovnal alebo zvýšil nad tri góly, brankár zostane v bráne.
+    Posledných päť minút tretej tretiny je v skutočnom čase 30 sekúnd, v Rapide 15.
+  </Rule>
+  <Rule icon="hourglass_top" title="Na konci zápasu">
+    V posledných sekundách tretej tretiny a v predĺžení počká potvrdenie zmeny, kým hra ukáže akciu,
+    ktorá práve beží - odpoveď tak dopredu neprezradí, či sa bude hrať ďalej. Keď sa zápas skončí
+    skôr, než by zmena začala platiť, nič sa nestane. V nájazdoch sa už nič nemení.
+  </Rule>
+</Rules>
